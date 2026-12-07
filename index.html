@@ -82,22 +82,41 @@ footer{border-top:1px solid #e0e7ef;background:#edf2f7;color:#617286}
 <nav class="nav" id="nav"><a class="active" href="#">मुख्यपृष्ठ</a><a href="#latest">ताज्या बातम्या</a><a href="#maharashtra">महाराष्ट्र</a><a href="#national">देश</a><a href="#world">आंतरराष्ट्रीय</a><a href="#categories">विभाग</a></nav>
 <div class="actions"><button class="searchbtn" onclick="document.getElementById('search').focus()">⌕ शोधा</button><button class="langbtn" onclick="alert('English news editions will appear here when published.')">ENGLISH</button><button class="menuBtn" onclick="document.getElementById('nav').classList.toggle('open')">☰</button></div>
 </div></header>
-<div class="ticker"><div class="wrap"><span class="tickerLabel">BREAKING</span><div class="tickerText">लोकवार्ता — महाराष्ट्र, देश आणि जगातील महत्त्वाच्या घडामोडींसाठी तुमचे विश्वासार्ह डिजिटल व्यासपीठ.</div></div></div>
+<div class="ticker"><div class="wrap"><span class="tickerLabel">BREAKING</span><div class="tickerText" id="tickerText">आजच्या ताज्या आणि पडताळलेल्या बातम्या...</div></div></div>
 <main class="wrap">
 <div class="eyebrow">THE NEWS. THE NOW. THE FUTURE.</div>
 <section class="hero">
-<article class="lead"><span class="label">✦ मुख्य बातमी</span><h1>प्रत्येक बातमीला नवा दृष्टिकोन. प्रत्येक आवाजाला व्यासपीठ.</h1><p>महाराष्ट्रापासून जगापर्यंतच्या घडामोडी, विश्वासार्ह माहिती आणि महत्त्वाचे विश्लेषण — एका आधुनिक डिजिटल व्यासपीठावर.</p><a class="read" href="#latest">बातम्या वाचा <span>↗</span></a></article>
-<div class="sideLead"><article class="sideCard"><span class="eyebrow">MAHARASHTRA</span><h2>महाराष्ट्रातील प्रत्येक घडामोडीवर लक्ष</h2><p>जिल्हा, शहर आणि गावागावातील बातम्या.</p></article><article class="sideCard"><span class="eyebrow">BEYOND BORDERS</span><h2>देश-विदेशातील बातम्या एका क्लिकवर</h2><p>महत्त्वाच्या राष्ट्रीय आणि आंतरराष्ट्रीय घडामोडी.</p></article></div>
+<article class="lead" id="heroLead"><span class="label">✦ मुख्य बातमी</span><h1 id="heroTitle">आजच्या महत्त्वाच्या बातम्या</h1><p id="heroExcerpt">लोकवार्ता डेस्ककडून विश्वासार्ह आणि पडताळलेल्या बातम्या.</p><a class="read" id="heroLink" href="#latest">बातमी वाचा <span>↗</span></a></article>
+<div class="sideLead"><article class="sideCard" id="sideOne"><span class="eyebrow">TOP STORY</span><h2 id="sideTitleOne">महाराष्ट्रातील ताज्या घडामोडी</h2><p id="sideExcerptOne">ताज्या बातम्या वाचा.</p></article><article class="sideCard" id="sideTwo"><span class="eyebrow">TOP STORY</span><h2 id="sideTitleTwo">देश-विदेशातील अपडेट्स</h2><p id="sideExcerptTwo">महत्त्वाच्या बातम्या.</p></article></div>
 </section>
 <section id="categories"><div class="sectionHead"><div><div class="eyebrow">EXPLORE TOPICS</div><h2>बातम्यांचे विभाग</h2><p>तुमच्या आवडीच्या विषयांवरील अपडेट्स.</p></div></div>
 <div class="categoryGrid"><a class="cat" id="maharashtra" href="#latest"><strong>महाराष्ट्र</strong><small>MAHARASHTRA</small></a><a class="cat" id="national" href="#latest"><strong>देश</strong><small>INDIA</small></a><a class="cat" id="world" href="#latest"><strong>आंतरराष्ट्रीय</strong><small>WORLD</small></a><a class="cat" href="#latest"><strong>राजकारण</strong><small>POLITICS</small></a><a class="cat" href="#latest"><strong>व्यापार</strong><small>BUSINESS</small></a><a class="cat" href="#latest"><strong>क्रीडा</strong><small>SPORTS</small></a><a class="cat" href="#latest"><strong>मनोरंजन</strong><small>ENTERTAINMENT</small></a><a class="cat" href="#latest"><strong>तंत्रज्ञान</strong><small>TECHNOLOGY</small></a><a class="cat" href="#latest"><strong>शिक्षण</strong><small>EDUCATION</small></a><a class="cat" href="#latest"><strong>आरोग्य</strong><small>HEALTH</small></a><a class="cat" href="#latest"><strong>विशेष लेख</strong><small>FEATURES</small></a><a class="cat" href="#latest"><strong>व्हिडिओ</strong><small>VIDEOS</small></a></div></section>
 <section id="latest"><div class="sectionHead"><div><div class="eyebrow">LATEST UPDATES</div><h2>ताज्या बातम्या</h2><p>नवीनतम बातम्या आणि महत्त्वाच्या अपडेट्स.</p></div><a class="viewall" href="#latest">सर्व बातम्या ↗</a></div>
-<div class="newsGrid"><div class="empty"><strong>ताज्या बातम्या लवकरच येथे दिसतील</strong>बातम्यांचा डेटा किंवा Admin Panel जोडल्यावर प्रकाशित बातम्या या विभागात आपोआप दिसतील.</div></div></section>
+<div class="newsGrid" id="newsGrid"><div class="empty"><strong>बातम्या लोड होत आहेत...</strong>कृपया थोडा वेळ थांबा.</div></div></section>
 <div class="newsletter"><div><span>LOKVARTA DIGITAL</span><h2>जोडलेले राहा. जागरूक राहा.</h2><p>तुमच्या परिसरातील आणि जगभरातील महत्त्वाच्या घडामोडींसाठी लोकवार्तासोबत रहा.</p></div><a class="read" href="#latest">ताज्या अपडेट्सकडे जा ↗</a></div>
 </main>
 <footer><div class="wrap foot"><div><strong><span class="lok">लोक</span><span class="varta">वार्ता</span></strong><div class="tag">बातमी तुमची, आवाज जनतेचा</div></div><small>© <span id="year"></span> LOKVARTA. सर्व हक्क राखीव.</small></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.min.js"></script>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('today').textContent=new Intl.DateTimeFormat('mr-IN',{dateStyle:'full'}).format(new Date());
+const lvdb=window.supabase.createClient('https://vezrygcmdcmihnyuevcw.supabase.co','sb_publishable_3Cnbz7c-PVU0zo6oe7HvhQ_igzXpIKG');
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const categoryNames={maharashtra:'महाराष्ट्र',india:'देश',world:'विदेश',politics:'राजकारण',business:'व्यापार',sports:'क्रीडा',entertainment:'मनोरंजन',technology:'तंत्रज्ञान',education:'शिक्षण',health:'आरोग्य',features:'विशेष',videos:'व्हिडिओ'};
+function card(n){const img=n.cover_image_url?'<img src="'+esc(n.cover_image_url)+'" alt="" style="width:100%;height:100%;object-fit:cover">':'लोकवार्ता';return '<a class="newsCard" href="article.html?slug='+encodeURIComponent(n.slug)+'"><div class="thumb">'+img+'</div><div class="newsBody"><div class="meta"><b>'+esc(categoryNames[n.category_slug]||n.category_slug)+'</b><span>'+new Date(n.published_at||n.created_at).toLocaleDateString('mr-IN')+'</span></div><h3>'+esc(n.title_mr)+'</h3><p>'+esc(n.excerpt_mr||n.body_mr.slice(0,150))+'</p><span class="read">सविस्तर वाचा ↗</span></div></a>'}
+async function loadLokvartaNews(){
+ const {data,error}=await lvdb.from('news').select('id,title_mr,excerpt_mr,body_mr,slug,category_slug,cover_image_url,is_breaking,is_featured,published_at,created_at').eq('status','published').order('published_at',{ascending:false}).limit(30);
+ const grid=document.getElementById('newsGrid');
+ if(error||!data||!data.length){grid.innerHTML='<div class="empty"><strong>सध्या प्रकाशित बातम्या उपलब्ध नाहीत</strong>नवीन बातम्या प्रकाशित झाल्यावर येथे दिसतील.</div>';return}
+ const featured=data.find(n=>n.is_featured)||data[0], sides=data.filter(n=>n.id!==featured.id).slice(0,2);
+ document.getElementById('heroTitle').textContent=featured.title_mr;
+ document.getElementById('heroExcerpt').textContent=featured.excerpt_mr||featured.body_mr.slice(0,180);
+ document.getElementById('heroLink').href='article.html?slug='+encodeURIComponent(featured.slug);
+ if(sides[0]){document.getElementById('sideTitleOne').textContent=sides[0].title_mr;document.getElementById('sideExcerptOne').textContent=sides[0].excerpt_mr||'';document.getElementById('sideOne').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[0].slug)}
+ if(sides[1]){document.getElementById('sideTitleTwo').textContent=sides[1].title_mr;document.getElementById('sideExcerptTwo').textContent=sides[1].excerpt_mr||'';document.getElementById('sideTwo').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[1].slug)}
+ document.getElementById('tickerText').textContent=data.filter(n=>n.is_breaking).map(n=>n.title_mr).slice(0,5).join('  •  ')||data.slice(0,3).map(n=>n.title_mr).join('  •  ');
+ grid.innerHTML=data.map(card).join('');
+}
+loadLokvartaNews();
 </script>
 </body></html>
