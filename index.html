@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071426">
+<meta name="theme-color" content="#ffffff">
 <meta name="description" content="लोकवार्ता - महाराष्ट्र, देश आणि जगातील ताज्या बातम्या.">
 <title>लोकवार्ता | बातमी तुमची, आवाज जनतेचा</title>
 <style>
@@ -22,6 +22,57 @@ main{padding:30px 0 70px}.eyebrow{font:700 10px Manrope;letter-spacing:.2em;colo
 footer{border-top:1px solid var(--line);background:#040e1b;padding:35px 0;color:var(--muted)}.foot{display:flex;align-items:center;justify-content:space-between;gap:20px}.foot strong{font-size:23px;color:var(--blue)}.foot strong .lok{color:var(--blue)}.foot strong .varta{color:var(--red)}.foot small{font:11px Manrope}
 @media(max-width:950px){.nav{gap:13px}.brand{min-width:auto}.brandname{font-size:26px}.hero{grid-template-columns:1fr}.sideLead{grid-template-columns:1fr 1fr;grid-template-rows:auto}.sideCard{min-height:190px}.categoryGrid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.wrap{width:min(100% - 28px,1240px)}.topline .wrap{font-size:10px}.head{height:72px}.brandmark{width:40px;height:40px}.brandname{font-size:24px}.tag{font-size:8px}.nav{display:none;position:absolute;top:72px;left:0;right:0;padding:18px 22px;background:#091a2d;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav.open{display:flex}.menuBtn{display:block}.searchbtn{display:none}.hero{margin-top:14px}.lead{min-height:390px;padding:23px}.lead:after{width:140px;height:140px;right:8%;top:17%}.lead h1{font-size:32px}.sideLead{grid-template-columns:1fr}.sideCard{min-height:170px}.sectionHead{margin-top:35px}.sectionHead h2{font-size:24px}.categoryGrid{grid-template-columns:repeat(2,1fr)}.newsGrid{grid-template-columns:1fr}.thumb{height:155px}.newsletter{align-items:flex-start;flex-direction:column}.foot{align-items:flex-start;flex-direction:column}}
+
+/* Light editorial theme */
+:root{--bg:#f5f7fa;--panel:#ffffff;--panel2:#eef4fa;--ink:#172536;--muted:#68788a;--blue:#1673D1;--cyan:#1673D1;--red:#E53935;--line:rgba(24,50,78,.13);--gold:#f6c76a}
+body{background:#f5f7fa;color:#172536}
+.topline{background:#f0f3f7;border-bottom:1px solid #e1e7ee;color:#526477}
+.live{color:#E53935}
+header{background:rgba(255,255,255,.96);border-bottom:1px solid #e2e8ef;box-shadow:0 3px 14px rgba(20,45,75,.045)}
+.brandmark{background:linear-gradient(145deg,rgba(22,115,209,.10),rgba(229,57,53,.08));box-shadow:0 3px 12px rgba(22,115,209,.08)}
+.tag{color:#78889a}
+.nav{color:#33465b}
+.nav a:hover,.nav a.active{color:#1673D1}
+.searchbtn,.langbtn,.menuBtn{background:#fff;color:#26384b;border-color:#d7e0e9}
+.langbtn{color:#1673D1;border-color:rgba(22,115,209,.35)}
+.ticker{background:linear-gradient(90deg,#fff0f0,#edf5ff);border-bottom:1px solid #e5eaf0}
+.tickerText{color:#3b4d60}
+.eyebrow{color:#1673D1}
+.eyebrow:before{background:#1673D1}
+.lead{border:1px solid rgba(22,115,209,.18);background:radial-gradient(ellipse at 78% 24%,rgba(22,115,209,.12),transparent 28%),radial-gradient(ellipse at 22% 82%,rgba(229,57,53,.07),transparent 35%),linear-gradient(135deg,#eaf3fc,#f8fbff 72%);box-shadow:0 8px 28px rgba(28,63,100,.06)}
+.lead:before{color:rgba(22,65,105,.045)}
+.lead:after{border-color:rgba(22,115,209,.18);box-shadow:0 0 0 28px rgba(22,115,209,.025),0 0 0 58px rgba(22,115,209,.018)}
+.lead h1{color:#15283d}
+.lead p{color:#52677d}
+.label{background:rgba(229,57,53,.08);border-color:rgba(229,57,53,.22);color:#c52f2b}
+.read{color:#1673D1}
+.sideCard{border:1px solid #e0e7ef;background:linear-gradient(145deg,#fff,#f1f6fb);box-shadow:0 5px 20px rgba(28,63,100,.045)}
+.sideCard:before{border-color:rgba(22,115,209,.16);box-shadow:0 0 0 22px rgba(22,115,209,.025),0 0 0 48px rgba(22,115,209,.018)}
+.sideCard h2{color:#1c3045}
+.sideCard p,.sectionHead p{color:#6b7b8d}
+.sectionHead h2{color:#172b40}
+.viewall{color:#1673D1}
+.cat{border-color:#e0e6ed;background:#fff;box-shadow:0 2px 9px rgba(20,45,75,.025)}
+.cat:hover{border-color:rgba(22,115,209,.4);background:#f1f7fd}
+.cat strong{color:#24384d}
+.cat small{color:#748397}
+.newsCard{border-color:#e1e7ee;background:#fff;box-shadow:0 4px 16px rgba(20,45,75,.045)}
+.newsCard:hover{border-color:rgba(22,115,209,.35)}
+.thumb{background:radial-gradient(circle at 70% 35%,rgba(22,115,209,.13),transparent 24%),linear-gradient(135deg,#e6f0fa,#f5f8fc);color:rgba(22,115,209,.7)}
+.meta{color:#748397}
+.meta b{color:#1673D1}
+.newsBody h3{color:#1d3045}
+.newsBody p{color:#6b7b8d}
+.empty{border-color:rgba(22,115,209,.24);color:#68788a;background:#fff}
+.empty strong{color:#20364d}
+.newsletter{border-color:rgba(22,115,209,.17);background:linear-gradient(110deg,#eaf3fc,#fff4f3,#fff)}
+.newsletter h2{color:#1b3045}
+.newsletter p{color:#66798d}
+.newsletter span{color:#1673D1}
+footer{border-top:1px solid #e0e7ef;background:#edf2f7;color:#617286}
+.foot .tag{color:#75869a}
+@media(max-width:700px){.nav.open{background:#fff;border-bottom:1px solid #e2e8ef}}
+
 </style>
 </head>
 <body>
