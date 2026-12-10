@@ -6,9 +6,8 @@
 @media(max-width:520px){.head{min-height:66px}.brand{font-size:24px}.article{margin:16px auto}.toolbar{align-items:flex-start}}
 </style></head><body><div class="top"><div class="wrap head"><a class="brand" href="/">LOK<span>VARTA</span></a><a class="back" id="backLink" href="/">← Home</a></div></div>
 <main class="wrap"><article class="article" id="article"><div class="error">बातमी लोड होत आहे...</div></article></main><footer>© <span id="year"></span> LokVarta · लोकवार्ता</footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.min.js"></script><script>
+<script>
 document.getElementById('year').textContent=new Date().getFullYear();
-const db=window.supabase.createClient('https://vezrygcmdcmihnyuevcw.supabase.co','sb_publishable_3Cnbz7c-PVU0zo6oe7HvhQ_igzXpIKG');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cats={maharashtra:{mr:'महाराष्ट्र',en:'Maharashtra'},india:{mr:'देश',en:'India'},world:{mr:'जग',en:'World'},politics:{mr:'राजकारण',en:'Politics'},business:{mr:'व्यापार',en:'Business'},sports:{mr:'क्रीडा',en:'Sports'},entertainment:{mr:'मनोरंजन',en:'Entertainment'},technology:{mr:'तंत्रज्ञान',en:'Technology'},education:{mr:'शिक्षण',en:'Education'},health:{mr:'आरोग्य',en:'Health'},features:{mr:'विशेष',en:'Features'},videos:{mr:'व्हिडिओ',en:'Videos'}};
 let newsItem=null,currentLang=localStorage.getItem('lokvarta-language')==='mr'?'mr':'en';
@@ -37,8 +36,9 @@ function renderArticle(){
 (async()=>{
  const slug=new URLSearchParams(location.search).get('slug');
  if(!slug){document.getElementById('article').innerHTML='<div class="error">News article not found.</div>';return}
- const {data:n,error}=await db.from('news').select('*').eq('slug',slug).eq('status','published').single();
- if(error||!n){document.getElementById('article').innerHTML='<div class="error"><h2>This news article is currently unavailable.</h2><a href="/">Return to homepage</a></div>';return}
+ try{const response=await fetch('./news.json?updated='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('News file could not be loaded');const payload=await response.json();const n=(payload.news||[]).find(item=>item.slug===slug&&item.status==='published');
+ if(!n){document.getElementById('article').innerHTML='<div class="error"><h2>This news article is currently unavailable.</h2><a href="/">Return to homepage</a></div>';return}
  newsItem=n;renderArticle();
+ }catch(error){console.error(error);document.getElementById('article').innerHTML='<div class="error"><h2>News could not be loaded.</h2><a href="/">Return to homepage</a></div>'}
 })();
 </script></body></html>
