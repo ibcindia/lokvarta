@@ -73,6 +73,76 @@ footer{border-top:1px solid #e0e7ef;background:#edf2f7;color:#617286}
 .foot .tag{color:#75869a}
 @media(max-width:700px){.nav.open{background:#fff;border-bottom:1px solid #e2e8ef}}
 
+
+/* LOKVARTA editorial homepage refresh — inspired by newspaper hierarchy, not copied */
+:root{--red:#c81924;--blue:#1673D1}
+body{background:#f2f3f5;color:#202a35}
+.wrap{width:min(1280px,calc(100% - 36px))}
+.topline{background:#f7f7f7;color:#66717d}
+.topline .wrap{height:30px}
+header{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.06);border-bottom:3px solid #c81924}
+.head{height:82px;justify-content:center;position:relative}
+.brand{position:absolute;left:0;min-width:0}
+.brandmark{display:none}
+.brandname{font-family:Georgia,serif;font-size:38px;font-weight:800;letter-spacing:-1.5px}
+.brandname .lok{color:#c81924}.brandname .varta{color:#252b33}
+.tag{font-size:9px;letter-spacing:.12em;color:#7c8792}
+.nav{gap:19px;font-size:13px;font-weight:700;color:#303b47}
+.actions{position:absolute;right:0}
+.langbtn{border:0;background:#f3f4f6;color:#303b47;border-radius:3px}
+.ticker{background:#fff;border-bottom:1px solid #e1e4e8}
+.ticker .wrap{min-height:42px}
+.tickerLabel{background:#c81924;border-radius:2px}
+.tickerText{color:#303b47;font-weight:600}
+main{padding:22px 0 60px}
+.eyebrow{color:#c81924;letter-spacing:.14em}
+.eyebrow:before{background:#c81924}
+.hero{grid-template-columns:minmax(0,1.65fr) minmax(250px,.85fr) minmax(220px,.65fr);gap:18px;margin-top:12px;align-items:stretch}
+.lead{min-height:430px;border-radius:3px;padding:28px;background:#172536 center/cover no-repeat;box-shadow:none;border:0}
+.lead:before,.lead:after{display:none}
+.lead:after{content:'';display:block;position:absolute;inset:0;width:auto;height:auto;border:0;border-radius:0;background:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.03) 72%);box-shadow:none;z-index:0}
+.lead>*{z-index:1}
+.lead h1{color:#fff;font-size:clamp(27px,3vw,40px);max-width:680px}
+.lead p{color:#e4e8ed}
+.label{background:#c81924;color:#fff;border:0;border-radius:2px}
+.read{color:#c81924}
+.lead .read{color:#fff}
+.sideLead{grid-template-columns:1fr;grid-template-rows:1fr 1fr;gap:12px}
+.sideCard{border-radius:3px;padding:18px;min-height:0;background:#fff;border:1px solid #e1e4e8;box-shadow:none}
+.sideCard:before{display:none}
+.sideCard h2{font-size:19px;color:#202a35}
+.sideCard p{color:#697581}
+.topHeadlines{background:#fff;border:1px solid #e1e4e8;padding:16px 17px;min-width:0}
+.topHeadlines h2{font:800 17px Manrope,sans-serif;border-bottom:2px solid #c81924;padding-bottom:10px;margin:0 0 4px;color:#202a35}
+.headlineItem{display:block;padding:12px 0;border-bottom:1px solid #eceff2}
+.headlineItem:last-child{border-bottom:0}
+.headlineItem small{display:block;color:#c81924;font:700 10px Manrope,sans-serif;text-transform:uppercase;margin-bottom:5px}
+.headlineItem strong{font-size:14px;line-height:1.4;color:#283544}
+.sectionHead{margin:34px 0 15px}
+.sectionHead h2{font-size:24px;border-left:4px solid #c81924;padding-left:11px}
+.categoryGrid{grid-template-columns:repeat(6,1fr);gap:8px}
+.cat{border-radius:3px;padding:13px 9px;background:#fff;border:1px solid #e3e6ea;box-shadow:none}
+.cat:hover{transform:translateY(-2px);border-color:#c81924;background:#fff}
+.cat strong{font-size:14px}
+.newsGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.newsCard{border-radius:3px;background:#fff;border:1px solid #e1e4e8;box-shadow:none}
+.newsCard:hover{transform:translateY(-2px);border-color:#c81924}
+.thumb{height:190px;background:#e7ebef;display:block;overflow:hidden}
+.thumb img{transition:transform .35s}
+.newsCard:hover .thumb img{transform:scale(1.04)}
+.newsBody{padding:15px 16px 17px}
+.newsBody h3{font-size:18px;line-height:1.35;margin:9px 0}
+.newsBody p{font-size:13px;line-height:1.55}
+.meta{font-size:10px}
+.newsletter{border-radius:3px;background:#fff;border:1px solid #e1e4e8}
+footer{background:#222a33;color:#c4ccd5;border:0}
+.foot strong .lok{color:#fff}.foot strong .varta{color:#ff7279}
+@media(max-width:1050px){.hero{grid-template-columns:1.3fr .8fr}.topHeadlines{grid-column:1/-1}.topHeadlines .headlineList{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.headlineItem{border-bottom:0;border-right:1px solid #eceff2;padding:8px 12px 8px 0}}
+@media(max-width:700px){
+ .wrap{width:calc(100% - 24px)}.head{height:68px;justify-content:flex-start}.brand{position:static}.brandname{font-size:30px}.actions{right:0}.nav{top:68px}.hero{grid-template-columns:1fr}.lead{min-height:340px;padding:22px}.sideLead{grid-template-columns:1fr 1fr;grid-template-rows:auto}.sideCard{min-height:170px}.topHeadlines{grid-column:auto}.topHeadlines .headlineList{display:block}.headlineItem{border-bottom:1px solid #eceff2;border-right:0;padding:11px 0}.categoryGrid{grid-template-columns:repeat(3,1fr)}.newsGrid{grid-template-columns:1fr 1fr;gap:10px}.thumb{height:125px}.newsBody{padding:12px}.newsBody h3{font-size:15px}.newsBody p{display:none}
+}
+@media(max-width:440px){.newsGrid{grid-template-columns:1fr}.thumb{height:190px}.sideLead{grid-template-columns:1fr}.sideCard{min-height:145px}.topline .wrap span:first-child{font-size:9px}}
+
 </style>
 </head>
 <body>
@@ -88,6 +158,7 @@ footer{border-top:1px solid #e0e7ef;background:#edf2f7;color:#617286}
 <section class="hero">
 <article class="lead" id="heroLead"><span class="label">✦ मुख्य बातमी</span><h1 id="heroTitle">आजच्या महत्त्वाच्या बातम्या</h1><p id="heroExcerpt">लोकवार्ता डेस्ककडून विश्वासार्ह आणि पडताळलेल्या बातम्या.</p><a class="read" id="heroLink" href="#latest">बातमी वाचा <span>↗</span></a></article>
 <div class="sideLead"><article class="sideCard" id="sideOne"><span class="eyebrow">TOP STORY</span><h2 id="sideTitleOne">महाराष्ट्रातील ताज्या घडामोडी</h2><p id="sideExcerptOne">ताज्या बातम्या वाचा.</p></article><article class="sideCard" id="sideTwo"><span class="eyebrow">TOP STORY</span><h2 id="sideTitleTwo">देश-विदेशातील अपडेट्स</h2><p id="sideExcerptTwo">महत्त्वाच्या बातम्या.</p></article></div>
+<aside class="topHeadlines"><h2>TOP HEADLINES</h2><div class="headlineList" id="headlineList"><div class="headlineItem">Loading latest headlines…</div></div></aside>
 </section>
 <section id="categories"><div class="sectionHead"><div><div class="eyebrow">EXPLORE TOPICS</div><h2>बातम्यांचे विभाग</h2><p>तुमच्या आवडीच्या विषयांवरील अपडेट्स.</p></div></div>
 <div class="categoryGrid"><a class="cat" id="maharashtra" href="#latest"><strong>महाराष्ट्र</strong><small>MAHARASHTRA</small></a><a class="cat" id="national" href="#latest"><strong>देश</strong><small>INDIA</small></a><a class="cat" id="world" href="#latest"><strong>आंतरराष्ट्रीय</strong><small>WORLD</small></a><a class="cat" href="#latest"><strong>राजकारण</strong><small>POLITICS</small></a><a class="cat" href="#latest"><strong>व्यापार</strong><small>BUSINESS</small></a><a class="cat" href="#latest"><strong>क्रीडा</strong><small>SPORTS</small></a><a class="cat" href="#latest"><strong>मनोरंजन</strong><small>ENTERTAINMENT</small></a><a class="cat" href="#latest"><strong>तंत्रज्ञान</strong><small>TECHNOLOGY</small></a><a class="cat" href="#latest"><strong>शिक्षण</strong><small>EDUCATION</small></a><a class="cat" href="#latest"><strong>आरोग्य</strong><small>HEALTH</small></a><a class="cat" href="#latest"><strong>विशेष लेख</strong><small>FEATURES</small></a><a class="cat" href="#latest"><strong>व्हिडिओ</strong><small>VIDEOS</small></a></div></section>
@@ -139,11 +210,14 @@ function renderNews(){
  const grid=document.getElementById('newsGrid');if(!newsCache.length){grid.innerHTML='<div class="empty"><strong>'+ui[currentLang].emptyTitle+'</strong>'+ui[currentLang].emptyText+'</div>';return}
  grid.innerHTML=newsCache.map(card).join('');
  const featured=newsCache.find(n=>n.is_featured)||newsCache[0], sides=newsCache.filter(n=>n.id!==featured.id).slice(0,2);
+ const hero=document.getElementById('heroLead');
+ if(featured.cover_image_url){hero.style.backgroundImage='linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.04) 72%),url("'+String(featured.cover_image_url).replace(/["\\]/g,'')+'")';}
  document.getElementById('heroTitle').textContent=val(featured,'title_en','title_mr');
  document.getElementById('heroExcerpt').textContent=val(featured,'excerpt_en','excerpt_mr')||val(featured,'body_en','body_mr').slice(0,180);
  document.getElementById('heroLink').href='article.html?slug='+encodeURIComponent(featured.slug);
- if(sides[0]){document.getElementById('sideTitleOne').textContent=val(sides[0],'title_en','title_mr');document.getElementById('sideExcerptOne').textContent=val(sides[0],'excerpt_en','excerpt_mr');document.getElementById('sideOne').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[0].slug)}
- if(sides[1]){document.getElementById('sideTitleTwo').textContent=val(sides[1],'title_en','title_mr');document.getElementById('sideExcerptTwo').textContent=val(sides[1],'excerpt_en','excerpt_mr');document.getElementById('sideTwo').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[1].slug)}
+ if(sides[0]){document.getElementById('sideTitleOne').textContent=val(sides[0],'title_en','title_mr');document.getElementById('sideExcerptOne').textContent=val(sides[0],'excerpt_en','excerpt_mr');document.getElementById('sideOne').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[0].slug);if(sides[0].cover_image_url)document.getElementById('sideOne').style.borderTop='4px solid #c81924'}
+ if(sides[1]){document.getElementById('sideTitleTwo').textContent=val(sides[1],'title_en','title_mr');document.getElementById('sideExcerptTwo').textContent=val(sides[1],'excerpt_en','excerpt_mr');document.getElementById('sideTwo').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[1].slug);if(sides[1].cover_image_url)document.getElementById('sideTwo').style.borderTop='4px solid #c81924'}
+ const list=document.getElementById('headlineList');if(list)list.innerHTML=newsCache.slice(0,6).map(n=>'<a class="headlineItem" href="article.html?slug='+encodeURIComponent(n.slug)+'"><small>'+esc(catName(n.category_slug))+'</small><strong>'+esc(val(n,'title_en','title_mr'))+'</strong></a>').join('');
  document.getElementById('tickerText').textContent=newsCache.filter(n=>n.is_breaking).map(n=>val(n,'title_en','title_mr')).slice(0,5).join(' • ')||newsCache.slice(0,3).map(n=>val(n,'title_en','title_mr')).join(' • ');
 }
 async function loadLokvartaNews(){
