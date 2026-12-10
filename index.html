@@ -364,6 +364,78 @@ footer{background:#202830;color:#d4d9de;border:0}
 @media(max-width:700px){.nav{gap:0}.nav a{padding:12px}.spotlightGrid{grid-template-columns:1fr}.spotlightCard{grid-template-columns:100px 1fr}.editorialSection .sectionCards{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.editorialSection .sectionCards .thumb{height:112px}.editorialSection .sectionCards .newsBody h3{font-size:14px}}
 @media(max-width:440px){.editorialSection .sectionCards{grid-template-columns:1fr}.editorialSection .sectionCards .thumb{height:180px}}
 
+
+/* Compact Mid-Day-style story lists: small photo + headline side by side */
+#latest .newsGrid,
+.editorialSection .sectionCards{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 24px;
+  align-items:start;
+}
+#latest .newsCard,
+.editorialSection .sectionCards .newsCard{
+  display:grid;
+  grid-template-columns:116px minmax(0,1fr);
+  gap:13px;
+  align-items:start;
+  min-height:112px;
+  padding:12px 0;
+  border:0;
+  border-bottom:1px solid #e2e6ea;
+  border-radius:0;
+  background:#fff;
+  box-shadow:none;
+}
+#latest .newsCard:hover,
+.editorialSection .sectionCards .newsCard:hover{
+  transform:none;
+  border-color:#d5dce3;
+  background:#fafbfc;
+}
+#latest .newsCard .thumb,
+.editorialSection .sectionCards .thumb{
+  width:116px;
+  height:82px;
+  min-height:82px;
+  background:#edf0f3;
+  overflow:hidden;
+}
+#latest .newsCard .thumb img,
+.editorialSection .sectionCards .thumb img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+#latest .newsCard .newsBody,
+.editorialSection .sectionCards .newsBody{padding:0;min-width:0}
+#latest .newsCard .meta,
+.editorialSection .sectionCards .meta{font-size:10px;gap:8px}
+#latest .newsCard .newsBody h3,
+.editorialSection .sectionCards .newsBody h3{
+  font:700 16px/1.32 Georgia,'Hind Siliguri',serif;
+  margin:5px 0 0;
+  color:#202a35;
+}
+#latest .newsCard .newsBody p,
+#latest .newsCard .newsBody .read,
+.editorialSection .sectionCards .newsBody p,
+.editorialSection .sectionCards .newsBody .read{display:none}
+.headlineItem{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;align-items:center}
+.headlineItem .headlineThumb{width:62px;height:46px;object-fit:cover;background:#edf0f3}
+.headlineItem .headlineCopy{min-width:0}
+@media(max-width:760px){
+ #latest .newsGrid,.editorialSection .sectionCards{grid-template-columns:1fr;gap:0}
+ #latest .newsCard,.editorialSection .sectionCards .newsCard{grid-template-columns:104px minmax(0,1fr);min-height:100px}
+ #latest .newsCard .thumb,.editorialSection .sectionCards .thumb{width:104px;height:74px;min-height:74px}
+ #latest .newsCard .newsBody h3,.editorialSection .sectionCards .newsBody h3{font-size:15px}
+}
+@media(max-width:420px){
+ #latest .newsCard,.editorialSection .sectionCards .newsCard{grid-template-columns:92px minmax(0,1fr);gap:10px}
+ #latest .newsCard .thumb,.editorialSection .sectionCards .thumb{width:92px;height:68px;min-height:68px}
+}
+
 </style>
 </head>
 <body>
@@ -443,7 +515,7 @@ function renderNews(){
  document.getElementById('heroLink').href='article.html?slug='+encodeURIComponent(featured.slug);
  if(sides[0]){document.getElementById('sideTitleOne').textContent=val(sides[0],'title_en','title_mr');document.getElementById('sideExcerptOne').textContent=val(sides[0],'excerpt_en','excerpt_mr');document.getElementById('sideOne').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[0].slug);if(sides[0].cover_image_url)document.getElementById('sideOne').style.borderTop='4px solid #c81924'}
  if(sides[1]){document.getElementById('sideTitleTwo').textContent=val(sides[1],'title_en','title_mr');document.getElementById('sideExcerptTwo').textContent=val(sides[1],'excerpt_en','excerpt_mr');document.getElementById('sideTwo').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[1].slug);if(sides[1].cover_image_url)document.getElementById('sideTwo').style.borderTop='4px solid #c81924'}
- const list=document.getElementById('headlineList');if(list)list.innerHTML=newsCache.slice(0,6).map(n=>'<a class="headlineItem" href="article.html?slug='+encodeURIComponent(n.slug)+'"><small>'+esc(catName(n.category_slug))+'</small><strong>'+esc(val(n,'title_en','title_mr'))+'</strong></a>').join('');
+ const list=document.getElementById('headlineList');if(list)list.innerHTML=newsCache.slice(0,6).map(n=>'<a class="headlineItem" href="article.html?slug='+encodeURIComponent(n.slug)+'">'+(n.cover_image_url?'<img class="headlineThumb" src="'+esc(n.cover_image_url)+'" alt="">':'<span class="headlineThumb"></span>')+'<span class="headlineCopy"><small>'+esc(catName(n.category_slug))+'</small><strong>'+esc(val(n,'title_en','title_mr'))+'</strong></span></a>').join('');
  const spotlight=document.getElementById('spotlightGrid');
  if(spotlight){const picks=newsCache.filter(n=>n.is_featured).concat(newsCache.filter(n=>!n.is_featured)).slice(0,6);spotlight.innerHTML=picks.map(n=>'<a class="spotlightCard" href="article.html?slug='+encodeURIComponent(n.slug)+'"><div class="spotlightImage">'+(n.cover_image_url?'<img src="'+esc(n.cover_image_url)+'" alt="">':'')+'</div><div><small>'+esc(catName(n.category_slug))+'</small><h3>'+esc(val(n,'title_en','title_mr'))+'</h3></div></a>').join('');}
  const sectionRoot=document.getElementById('editorialSections');
