@@ -96,10 +96,8 @@ footer{border-top:1px solid #e0e7ef;background:#edf2f7;color:#617286}
 <div class="newsletter"><div><span>LOKVARTA DIGITAL</span><h2>जोडलेले राहा. जागरूक राहा.</h2><p>तुमच्या परिसरातील आणि जगभरातील महत्त्वाच्या घडामोडींसाठी लोकवार्तासोबत रहा.</p></div><a class="read" href="#latest">ताज्या अपडेट्सकडे जा ↗</a></div>
 </main>
 <footer><div class="wrap foot"><div><strong><span class="lok">लोक</span><span class="varta">वार्ता</span></strong><div class="tag">बातमी तुमची, आवाज जनतेचा</div></div><small>© <span id="year"></span> LOKVARTA. सर्व हक्क राखीव.</small></div></footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.min.js"></script>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
-const lvdb=window.supabase.createClient('https://vezrygcmdcmihnyuevcw.supabase.co','sb_publishable_3Cnbz7c-PVU0zo6oe7HvhQ_igzXpIKG');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const categories=[['maharashtra','Maharashtra','महाराष्ट्र'],['india','India','देश'],['world','World','जग'],['politics','Politics','राजकारण'],['business','Business','व्यापार'],['sports','Sports','क्रीडा'],['entertainment','Entertainment','मनोरंजन'],['technology','Technology','तंत्रज्ञान'],['education','Education','शिक्षण'],['health','Health','आरोग्य'],['features','Features','विशेष'],['videos','Videos','व्हिडिओ']];
 const ui={
@@ -149,8 +147,7 @@ function renderNews(){
  document.getElementById('tickerText').textContent=newsCache.filter(n=>n.is_breaking).map(n=>val(n,'title_en','title_mr')).slice(0,5).join(' • ')||newsCache.slice(0,3).map(n=>val(n,'title_en','title_mr')).join(' • ');
 }
 async function loadLokvartaNews(){
- const {data,error}=await lvdb.from('news').select('id,title_en,excerpt_en,body_en,title_mr,excerpt_mr,body_mr,slug,category_slug,cover_image_url,is_breaking,is_featured,published_at,created_at').eq('status','published').order('published_at',{ascending:false}).limit(30);
- if(error){console.error(error);newsCache=[]}else newsCache=data||[];renderNews();
+ try{const response=await fetch('./news.json?updated='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('News file could not be loaded');const payload=await response.json();newsCache=(payload.news||[]).filter(n=>n.status==='published').sort((x,y)=>new Date(y.published_at||y.created_at)-new Date(x.published_at||x.created_at)).slice(0,30)}catch(error){console.error(error);newsCache=[]}renderNews();
 }
 document.addEventListener('click',e=>{if(e.target&&e.target.id==='languageToggle'){currentLang=currentLang==='en'?'mr':'en';localStorage.setItem('lokvarta-language',currentLang);applyLanguage()}});
 applyLanguage();loadLokvartaNews();
