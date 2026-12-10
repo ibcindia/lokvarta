@@ -93,7 +93,7 @@ $('submissionForm').onsubmit=async e=>{e.preventDefault();const sources=parseSou
 $('resetForm').onclick=resetSubmission;
 document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));t.classList.add('active');activeFilter=t.dataset.filter;if(activeFilter==='new'){$('queuePanel').classList.add('hidden');$('detailPanel').classList.add('hidden');$('newPanel').classList.remove('hidden');resetSubmission()}else{$('newPanel').classList.add('hidden');$('queuePanel').classList.remove('hidden');$('detailPanel').classList.remove('hidden');loadQueue()}});
 $('refresh').onclick=()=>{loadQueue();loadCounts()};
-$('sendLink').onclick=async()=>{const email=$('email').value.trim().toLowerCase();if(email!==ADMIN_EMAIL){notice('loginMsg','This email is not authorized.',true);return}const {error}=await db.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname}});if(error)notice('loginMsg',error.message,true);else notice('loginMsg','Secure login link requested. Check your inbox and spam folder.')};
+$('sendLink').onclick=async()=>{const email=$('email').value.trim().toLowerCase();if(email!==ADMIN_EMAIL){notice('loginMsg','This email is not authorized.',true);return}const {error}=await db.auth.signInWithOtp({email,options:{emailRedirectTo:'https://lokvarta.co.in/admin/editorial.html'}});if(error)notice('loginMsg',error.message,true);else notice('loginMsg','Secure login link requested. Check your inbox and spam folder.')};
 $('logout').onclick=async()=>{await db.auth.signOut();location.reload()};
 db.auth.onAuthStateChange((_event,session)=>{if(session&&session.user.email===ADMIN_EMAIL)showDesk()});
 sessionCheck();
