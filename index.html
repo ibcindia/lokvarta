@@ -99,24 +99,60 @@ footer{border-top:1px solid #e0e7ef;background:#edf2f7;color:#617286}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.min.js"></script>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('today').textContent=new Intl.DateTimeFormat('mr-IN',{dateStyle:'full'}).format(new Date());
 const lvdb=window.supabase.createClient('https://vezrygcmdcmihnyuevcw.supabase.co','sb_publishable_3Cnbz7c-PVU0zo6oe7HvhQ_igzXpIKG');
-const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const categoryNames={maharashtra:'महाराष्ट्र',india:'देश',world:'विदेश',politics:'राजकारण',business:'व्यापार',sports:'क्रीडा',entertainment:'मनोरंजन',technology:'तंत्रज्ञान',education:'शिक्षण',health:'आरोग्य',features:'विशेष',videos:'व्हिडिओ'};
-function card(n){const img=n.cover_image_url?'<img src="'+esc(n.cover_image_url)+'" alt="" style="width:100%;height:100%;object-fit:cover">':'लोकवार्ता';return '<a class="newsCard" href="article.html?slug='+encodeURIComponent(n.slug)+'"><div class="thumb">'+img+'</div><div class="newsBody"><div class="meta"><b>'+esc(categoryNames[n.category_slug]||n.category_slug)+'</b><span>'+new Date(n.published_at||n.created_at).toLocaleDateString('mr-IN')+'</span></div><h3>'+esc(n.title_mr)+'</h3><p>'+esc(n.excerpt_mr||n.body_mr.slice(0,150))+'</p><span class="read">सविस्तर वाचा ↗</span></div></a>'}
-async function loadLokvartaNews(){
- const {data,error}=await lvdb.from('news').select('id,title_mr,excerpt_mr,body_mr,slug,category_slug,cover_image_url,is_breaking,is_featured,published_at,created_at').eq('status','published').order('published_at',{ascending:false}).limit(30);
- const grid=document.getElementById('newsGrid');
- if(error||!data||!data.length){grid.innerHTML='<div class="empty"><strong>सध्या प्रकाशित बातम्या उपलब्ध नाहीत</strong>नवीन बातम्या प्रकाशित झाल्यावर येथे दिसतील.</div>';return}
- const featured=data.find(n=>n.is_featured)||data[0], sides=data.filter(n=>n.id!==featured.id).slice(0,2);
- document.getElementById('heroTitle').textContent=featured.title_mr;
- document.getElementById('heroExcerpt').textContent=featured.excerpt_mr||featured.body_mr.slice(0,180);
- document.getElementById('heroLink').href='article.html?slug='+encodeURIComponent(featured.slug);
- if(sides[0]){document.getElementById('sideTitleOne').textContent=sides[0].title_mr;document.getElementById('sideExcerptOne').textContent=sides[0].excerpt_mr||'';document.getElementById('sideOne').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[0].slug)}
- if(sides[1]){document.getElementById('sideTitleTwo').textContent=sides[1].title_mr;document.getElementById('sideExcerptTwo').textContent=sides[1].excerpt_mr||'';document.getElementById('sideTwo').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[1].slug)}
- document.getElementById('tickerText').textContent=data.filter(n=>n.is_breaking).map(n=>n.title_mr).slice(0,5).join('  •  ')||data.slice(0,3).map(n=>n.title_mr).join('  •  ');
- grid.innerHTML=data.map(card).join('');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const categories=[['maharashtra','Maharashtra','महाराष्ट्र'],['india','India','देश'],['world','World','जग'],['politics','Politics','राजकारण'],['business','Business','व्यापार'],['sports','Sports','क्रीडा'],['entertainment','Entertainment','मनोरंजन'],['technology','Technology','तंत्रज्ञान'],['education','Education','शिक्षण'],['health','Health','आरोग्य'],['features','Features','विशेष'],['videos','Videos','व्हिडिओ']];
+const ui={
+ en:{top:'Maharashtra • India • World',home:'Home',latest:'Latest News',maha:'Maharashtra',india:'India',world:'World',categories:'Categories',breaking:'BREAKING',hero:'TOP STORY',read:'Read Story',catTitle:'News Categories',catSub:'Explore coverage across the subjects that matter.',latestTitle:'Latest News',latestSub:'Fresh reports and important updates.',viewAll:'View All ↗',stay:'Stay Connected. Stay Informed.',stayText:'Follow important developments from your community and around the world.',stayLink:'Explore Latest Updates ↗',emptyTitle:'No published news yet',emptyText:'New stories will appear here after publication.',readMore:'Read More ↗',tag:'THE VOICE OF THE PEOPLE'},
+ mr:{top:'महाराष्ट्र • भारत • जग',home:'मुख्यपृष्ठ',latest:'ताज्या बातम्या',maha:'महाराष्ट्र',india:'देश',world:'जग',categories:'विभाग',breaking:'महत्त्वाच्या बातम्या',hero:'मुख्य बातमी',read:'बातमी वाचा',catTitle:'बातम्यांचे विभाग',catSub:'तुमच्या आवडीच्या विषयांवरील अपडेट्स.',latestTitle:'ताज्या बातम्या',latestSub:'नवीनतम बातम्या आणि महत्त्वाच्या अपडेट्स.',viewAll:'सर्व बातम्या ↗',stay:'जोडलेले राहा. जागरूक राहा.',stayText:'तुमच्या परिसरातील आणि जगभरातील महत्त्वाच्या घडामोडींसाठी लोकवार्तासोबत रहा.',stayLink:'ताज्या अपडेट्सकडे जा ↗',emptyTitle:'सध्या प्रकाशित बातम्या उपलब्ध नाहीत',emptyText:'नवीन बातम्या प्रकाशित झाल्यावर येथे दिसतील.',readMore:'सविस्तर वाचा ↗',tag:'बातमी तुमची, आवाज जनतेचा'}
+};
+let currentLang=localStorage.getItem('lokvarta-language')==='mr'?'mr':'en';
+let newsCache=[];
+function val(n,en,mr){return currentLang==='en'?(n[en]||n[mr]||''):(n[mr]||n[en]||'')}
+function catName(key){const x=categories.find(a=>a[0]===key);return x?x[currentLang==='en'?1:2]:key}
+function applyLanguage(){
+ const t=ui[currentLang];document.documentElement.lang=currentLang;
+ document.title=currentLang==='en'?'LOKVARTA | The News. The Now. The Future.':'लोकवार्ता | बातमी तुमची, आवाज जनतेचा';
+ const spans=document.querySelectorAll('.topline .wrap span');if(spans[0])spans[0].textContent=t.top;
+ document.getElementById('today').textContent=new Intl.DateTimeFormat(currentLang==='mr'?'mr-IN':'en-IN',{dateStyle:'full'}).format(new Date());
+ const nav=document.querySelectorAll('#nav a');const navText=[t.home,t.latest,t.maha,t.india,t.world,t.categories];navText.forEach((x,i)=>{if(nav[i])nav[i].textContent=x});
+ const brand=document.querySelector('.brandname');if(brand)brand.innerHTML=currentLang==='en'?'<span class="lok">LOK</span><span class="varta">VARTA</span>':'<span class="lok">लोक</span><span class="varta">वार्ता</span>';
+ const tags=document.querySelectorAll('.brand .tag, footer .tag');tags.forEach(x=>x.textContent=t.tag);
+ const toggle=document.querySelector('.langbtn');if(toggle){toggle.textContent=currentLang==='en'?'मराठी':'English';toggle.onclick=null;toggle.id='languageToggle'}
+ const tick=document.querySelector('.tickerLabel');if(tick)tick.textContent=t.breaking;
+ const heroLabel=document.querySelector('#heroLead .label');if(heroLabel)heroLabel.textContent='✦ '+t.hero;
+ const heroLink=document.getElementById('heroLink');if(heroLink)heroLink.innerHTML=t.read+' <span>↗</span>';
+ const eyebrow=document.querySelector('main.wrap > .eyebrow');if(eyebrow)eyebrow.textContent=currentLang==='en'?'THE NEWS. THE NOW. THE FUTURE.':'बातमी. वर्तमान. भविष्य.';
+ const sideEyebrows=document.querySelectorAll('.sideCard .eyebrow');sideEyebrows.forEach(x=>x.textContent=t.hero);
+ const heads=document.querySelectorAll('.sectionHead');
+ if(heads[0]){const h=heads[0].querySelector('h2'),p=heads[0].querySelector('p');if(h)h.textContent=t.catTitle;if(p)p.textContent=t.catSub}
+ if(heads[1]){const h=heads[1].querySelector('h2'),p=heads[1].querySelector('p'),a=heads[1].querySelector('.viewall');if(h)h.textContent=t.latestTitle;if(p)p.textContent=t.latestSub;if(a)a.textContent=t.viewAll}
+ document.querySelectorAll('.categoryGrid .cat').forEach((el,i)=>{if(categories[i])el.querySelector('strong').textContent=categories[i][currentLang==='en'?1:2]});
+ const nl=document.querySelector('.newsletter');if(nl){const h=nl.querySelector('h2'),p=nl.querySelector('p'),a=nl.querySelector('a');if(h)h.textContent=t.stay;if(p)p.textContent=t.stayText;if(a)a.textContent=t.stayLink}
+ renderNews();
 }
-loadLokvartaNews();
+function card(n){
+ const title=val(n,'title_en','title_mr'),excerpt=val(n,'excerpt_en','excerpt_mr')||val(n,'body_en','body_mr').slice(0,150);
+ const img=n.cover_image_url?'<img src="'+esc(n.cover_image_url)+'" alt="" style="width:100%;height:100%;object-fit:cover">':'LOKVARTA';
+ const date=new Date(n.published_at||n.created_at).toLocaleDateString(currentLang==='mr'?'mr-IN':'en-IN');
+ return '<a class="newsCard" href="article.html?slug='+encodeURIComponent(n.slug)+'"><div class="thumb">'+img+'</div><div class="newsBody"><div class="meta"><b>'+esc(catName(n.category_slug))+'</b><span>'+esc(date)+'</span></div><h3>'+esc(title)+'</h3><p>'+esc(excerpt)+'</p><span class="read">'+ui[currentLang].readMore+'</span></div></a>';
+}
+function renderNews(){
+ const grid=document.getElementById('newsGrid');if(!newsCache.length){grid.innerHTML='<div class="empty"><strong>'+ui[currentLang].emptyTitle+'</strong>'+ui[currentLang].emptyText+'</div>';return}
+ grid.innerHTML=newsCache.map(card).join('');
+ const featured=newsCache.find(n=>n.is_featured)||newsCache[0], sides=newsCache.filter(n=>n.id!==featured.id).slice(0,2);
+ document.getElementById('heroTitle').textContent=val(featured,'title_en','title_mr');
+ document.getElementById('heroExcerpt').textContent=val(featured,'excerpt_en','excerpt_mr')||val(featured,'body_en','body_mr').slice(0,180);
+ document.getElementById('heroLink').href='article.html?slug='+encodeURIComponent(featured.slug);
+ if(sides[0]){document.getElementById('sideTitleOne').textContent=val(sides[0],'title_en','title_mr');document.getElementById('sideExcerptOne').textContent=val(sides[0],'excerpt_en','excerpt_mr');document.getElementById('sideOne').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[0].slug)}
+ if(sides[1]){document.getElementById('sideTitleTwo').textContent=val(sides[1],'title_en','title_mr');document.getElementById('sideExcerptTwo').textContent=val(sides[1],'excerpt_en','excerpt_mr');document.getElementById('sideTwo').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[1].slug)}
+ document.getElementById('tickerText').textContent=newsCache.filter(n=>n.is_breaking).map(n=>val(n,'title_en','title_mr')).slice(0,5).join(' • ')||newsCache.slice(0,3).map(n=>val(n,'title_en','title_mr')).join(' • ');
+}
+async function loadLokvartaNews(){
+ const {data,error}=await lvdb.from('news').select('id,title_en,excerpt_en,body_en,title_mr,excerpt_mr,body_mr,slug,category_slug,cover_image_url,is_breaking,is_featured,published_at,created_at').eq('status','published').order('published_at',{ascending:false}).limit(30);
+ if(error){console.error(error);newsCache=[]}else newsCache=data||[];renderNews();
+}
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='languageToggle'){currentLang=currentLang==='en'?'mr':'en';localStorage.setItem('lokvarta-language',currentLang);applyLanguage()}});
+applyLanguage();loadLokvartaNews();
 </script>
 </body></html>
