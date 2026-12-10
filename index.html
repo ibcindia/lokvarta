@@ -143,6 +143,106 @@ footer{background:#222a33;color:#c4ccd5;border:0}
 }
 @media(max-width:440px){.newsGrid{grid-template-columns:1fr}.thumb{height:190px}.sideLead{grid-template-columns:1fr}.sideCard{min-height:145px}.topline .wrap span:first-child{font-size:9px}}
 
+
+/* Mid-Day-inspired LOKVARTA newspaper layout refresh (original branding and components) */
+:root{--red:#c81924;--blue:#1769aa}
+body{background:#fff;color:#202a35;font-family:Arial,'Hind Siliguri',sans-serif}
+.wrap{width:min(1220px,calc(100% - 32px))}
+.topline{background:#f4f5f6;color:#596575;border-bottom:1px solid #e5e7eb}
+.topline .wrap{height:32px;font-size:11px}
+header{position:relative;background:#fff;border:0;border-bottom:1px solid #dfe3e8;box-shadow:none}
+.head{height:92px;justify-content:space-between}
+.brand{position:static;min-width:220px}
+.brandname{font-family:Georgia,'Noto Serif',serif;font-size:42px;letter-spacing:-1.8px;font-weight:800}
+.brandname .lok{color:#1769aa}.brandname .varta{color:#c81924}
+.tag{font-size:10px;letter-spacing:.08em;color:#6c7784}
+.nav{position:absolute;left:0;right:0;top:92px;height:46px;display:flex;justify-content:center;gap:0;background:#202a35;color:#fff;font-size:13px;font-weight:700;z-index:21}
+.nav a{padding:15px 17px;white-space:nowrap}
+.nav a:hover,.nav a.active{background:#c81924;color:#fff}
+.actions{position:static;margin-left:auto}
+.langbtn{background:#f1f4f7;color:#263747;border:1px solid #dce2e8;border-radius:3px}
+.menuBtn{display:none}
+.ticker{margin-top:46px;background:#fff;border-top:3px solid #c81924;border-bottom:1px solid #e5e8ec}
+.ticker .wrap{min-height:40px}
+.tickerLabel{border-radius:0;background:#c81924;padding:8px 12px}
+.tickerText{color:#263747;font-size:13px;font-weight:600}
+main{padding:20px 0 56px}
+main.wrap>.eyebrow{font-size:10px;color:#687585;letter-spacing:.16em}
+main.wrap>.eyebrow:before{background:#c81924}
+.hero{grid-template-columns:minmax(0,1.6fr) minmax(260px,.85fr) minmax(220px,.7fr);gap:16px;margin-top:12px}
+.lead{min-height:420px;padding:25px;border:0;border-radius:0;background-color:#293746;box-shadow:none}
+.lead:before{display:none}
+.lead:after{display:block;content:'';position:absolute;inset:0;width:auto;height:auto;border:0;border-radius:0;background:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.02) 76%);box-shadow:none;z-index:0}
+.lead>*{position:relative;z-index:1}
+.lead h1{font-family:Georgia,'Hind Siliguri',serif;font-size:clamp(27px,3vw,39px);line-height:1.17;margin:14px 0 10px;color:#fff}
+.lead p{font-size:14px;color:#edf1f5;line-height:1.55}
+.label{border-radius:0;background:#c81924;color:white;padding:6px 9px;font-size:11px}
+.lead .read{color:#fff}
+.sideLead{grid-template-columns:1fr;grid-template-rows:1fr 1fr;gap:12px}
+.sideCard{border:0;border-bottom:1px solid #e1e5e9;border-radius:0;padding:0 0 13px;min-height:0;background:#fff;box-shadow:none;cursor:pointer}
+.sideCard:before{display:none}
+.sideCard .eyebrow{font-size:9px;color:#c81924;letter-spacing:.12em}
+.sideCard .eyebrow:before{display:none}
+.sideCard h2{font-family:Georgia,'Hind Siliguri',serif;font-size:21px;line-height:1.28;margin:8px 0;color:#202a35}
+.sideCard p{font-size:12px;line-height:1.45;color:#697583}
+.topHeadlines{border:1px solid #e2e6ea;background:#f8f9fa;padding:14px}
+.topHeadlines h2{font-size:16px;border-bottom:2px solid #c81924;padding-bottom:10px;margin:0 0 2px}
+.headlineItem{padding:11px 0;border-bottom:1px solid #e4e7eb}
+.headlineItem small{color:#c81924;font-size:9px}
+.headlineItem strong{font-family:Georgia,'Hind Siliguri',serif;font-size:14px;line-height:1.35}
+.sectionHead{margin:34px 0 14px;border-bottom:1px solid #dfe3e8;padding-bottom:10px}
+.sectionHead h2{font-family:Georgia,'Hind Siliguri',serif;font-size:25px;border-left:4px solid #c81924;padding-left:10px}
+.sectionHead p{font-size:12px}
+.categoryGrid{grid-template-columns:repeat(6,1fr);gap:0;border-top:1px solid #e2e6ea;border-left:1px solid #e2e6ea}
+.cat{border:0;border-right:1px solid #e2e6ea;border-bottom:1px solid #e2e6ea;border-radius:0;padding:14px 8px;background:#fff;box-shadow:none}
+.cat:hover{transform:none;background:#f5f8fb;border-color:#d7dfe7}
+.cat strong{font-size:14px}
+.cat small{font-size:9px;letter-spacing:.04em}
+.newsGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.newsCard{border:0;border-bottom:1px solid #e1e5e9;border-radius:0;background:#fff;box-shadow:none}
+.newsCard:hover{transform:none;border-color:#c81924}
+.thumb{height:185px;background:#edf0f3;border-radius:0}
+.newsBody{padding:12px 0 17px}
+.newsBody h3{font-family:Georgia,'Hind Siliguri',serif;font-size:19px;line-height:1.3;color:#202a35}
+.newsBody p{font-size:13px;line-height:1.5;color:#657180}
+.meta{font-size:10px}
+.read{color:#1769aa}
+.newsletter{border-radius:0;border:1px solid #e1e5e9;background:#f5f7f9;padding:24px}
+.newsletter h2{font-family:Georgia,'Hind Siliguri',serif}
+footer{background:#202a35;color:#d2d8df}
+.foot strong .lok{color:#fff}.foot strong .varta{color:#ff737a}
+@media(max-width:1050px){
+ .head{height:82px}.nav{top:82px;justify-content:flex-start;overflow-x:auto}
+ .hero{grid-template-columns:minmax(0,1.4fr) minmax(240px,.8fr)}
+ .topHeadlines{grid-column:1/-1}
+ .topHeadlines .headlineList{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+ .headlineItem{border-right:1px solid #e4e7eb;padding:8px 12px 8px 0}
+}
+@media(max-width:700px){
+ .wrap{width:calc(100% - 24px)}
+ .head{height:68px}.brandname{font-size:31px}.brand{min-width:0}
+ .nav{top:68px;height:auto;display:none;position:absolute;left:0;right:0;padding:8px 12px;background:#202a35;flex-direction:column;align-items:stretch;overflow:visible}
+ .nav.open{display:flex}.nav a{padding:12px 10px}
+ .menuBtn{display:block}.searchbtn{display:none}
+ .ticker{margin-top:0}.ticker .wrap{min-height:38px}
+ .hero{grid-template-columns:1fr;gap:14px}
+ .lead{min-height:340px;padding:20px}
+ .sideLead{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+ .sideCard{min-height:150px}
+ .topHeadlines{grid-column:auto}
+ .topHeadlines .headlineList{display:block}
+ .headlineItem{border-right:0;border-bottom:1px solid #e4e7eb;padding:10px 0}
+ .categoryGrid{grid-template-columns:repeat(3,1fr)}
+ .newsGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .thumb{height:125px}.newsBody{padding:10px 0 14px}
+ .newsBody h3{font-size:16px}.newsBody p{display:none}
+}
+@media(max-width:440px){
+ .sideLead{grid-template-columns:1fr}.sideCard{min-height:0}
+ .newsGrid{grid-template-columns:1fr}.thumb{height:190px}
+ .topline .wrap span:first-child{font-size:9px}
+}
+
 </style>
 </head>
 <body>
