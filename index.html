@@ -436,6 +436,20 @@ footer{background:#202830;color:#d4d9de;border:0}
  #latest .newsCard .thumb,.editorialSection .sectionCards .thumb{width:92px;height:68px;min-height:68px}
 }
 
+
+/* TOP STORIES carousel */
+.topStoriesSlider{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-width:0}
+.sliderTop{position:absolute;top:22px;left:25px;right:25px;display:flex;justify-content:space-between;align-items:center;z-index:3}
+.sliderCount{font:700 11px Arial,sans-serif;color:#fff;background:rgba(0,0,0,.45);padding:7px 9px}
+.sliderBottom{display:flex;align-items:center;justify-content:space-between;gap:14px;position:relative;z-index:2}
+.sliderControls{display:flex;align-items:center;gap:7px}
+.sliderControls button{width:32px;height:32px;border:1px solid rgba(255,255,255,.7);background:rgba(0,0,0,.35);color:#fff;font-size:23px;line-height:1;cursor:pointer}
+.storyDots{display:flex;gap:5px;align-items:center}
+.storyDots button{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.55);cursor:pointer}
+.storyDots button.active{width:19px;border-radius:5px;background:#fff}
+.topStoriesSlider .label{margin-bottom:12px}
+@media(max-width:700px){.sliderTop{top:17px;left:18px;right:18px}.sliderBottom{align-items:flex-end}.sliderControls{gap:5px}.sliderControls button{width:29px;height:29px}}
+
 </style>
 </head>
 <body>
@@ -449,7 +463,7 @@ footer{background:#202830;color:#d4d9de;border:0}
 <main class="wrap">
 <div class="eyebrow">THE NEWS. THE NOW. THE FUTURE.</div>
 <section class="hero">
-<article class="lead" id="heroLead"><span class="label">✦ मुख्य बातमी</span><h1 id="heroTitle">आजच्या महत्त्वाच्या बातम्या</h1><p id="heroExcerpt">लोकवार्ता डेस्ककडून विश्वासार्ह आणि पडताळलेल्या बातम्या.</p><a class="read" id="heroLink" href="#latest">बातमी वाचा <span>↗</span></a></article>
+<article class="lead topStoriesSlider" id="heroLead"><div class="sliderTop"><span class="label">✦ TOP STORIES</span><span class="sliderCount" id="sliderCount">01 / 05</span></div><h1 id="heroTitle">आजच्या महत्त्वाच्या बातम्या</h1><p id="heroExcerpt">लोकवार्ता डेस्ककडून विश्वासार्ह आणि पडताळलेल्या बातम्या.</p><div class="sliderBottom"><a class="read" id="heroLink" href="#latest">बातमी वाचा <span>↗</span></a><div class="sliderControls"><button type="button" id="storyPrev" aria-label="Previous story">‹</button><div id="storyDots" class="storyDots"></div><button type="button" id="storyNext" aria-label="Next story">›</button></div></div></article>
 <div class="sideLead"><article class="sideCard" id="sideOne"><span class="eyebrow">TOP STORY</span><h2 id="sideTitleOne">महाराष्ट्रातील ताज्या घडामोडी</h2><p id="sideExcerptOne">ताज्या बातम्या वाचा.</p></article><article class="sideCard" id="sideTwo"><span class="eyebrow">TOP STORY</span><h2 id="sideTitleTwo">देश-विदेशातील अपडेट्स</h2><p id="sideExcerptTwo">महत्त्वाच्या बातम्या.</p></article></div>
 <aside class="topHeadlines"><h2>TOP HEADLINES</h2><div class="headlineList" id="headlineList"><div class="headlineItem">Loading latest headlines…</div></div></aside>
 </section>
@@ -504,15 +518,31 @@ function card(n){
  const date=new Date(n.published_at||n.created_at).toLocaleDateString(currentLang==='mr'?'mr-IN':'en-IN');
  return '<a class="newsCard" href="article.html?slug='+encodeURIComponent(n.slug)+'"><div class="thumb">'+img+'</div><div class="newsBody"><div class="meta"><b>'+esc(catName(n.category_slug))+'</b><span>'+esc(date)+'</span></div><h3>'+esc(title)+'</h3><p>'+esc(excerpt)+'</p><span class="read">'+ui[currentLang].readMore+'</span></div></a>';
 }
+let topStoryItems=[],topStoryIndex=0;
+function renderTopStorySlide(){
+ if(!topStoryItems.length)return;
+ const n=topStoryItems[topStoryIndex],hero=document.getElementById('heroLead');
+ const image=n.cover_image_url?String(n.cover_image_url).replace(/["\\]/g,''):'';
+ hero.style.backgroundImage=image?'linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.04) 72%),url("'+image+'")':'linear-gradient(135deg,#25394c,#111b27)';
+ document.getElementById('heroTitle').textContent=val(n,'title_en','title_mr');
+ document.getElementById('heroExcerpt').textContent=val(n,'excerpt_en','excerpt_mr')||val(n,'body_en','body_mr').slice(0,180);
+ document.getElementById('heroLink').href='article.html?slug='+encodeURIComponent(n.slug);
+ const count=document.getElementById('sliderCount');if(count)count.textContent=String(topStoryIndex+1).padStart(2,'0')+' / '+String(topStoryItems.length).padStart(2,'0');
+ const dots=document.getElementById('storyDots');if(dots)dots.innerHTML=topStoryItems.map((x,i)=>'<button type="button" class="'+(i===topStoryIndex?'active':'')+'" aria-label="Go to story '+(i+1)+'" data-slide="'+i+'"></button>').join('');
+}
+function moveTopStory(step){if(!topStoryItems.length)return;topStoryIndex=(topStoryIndex+step+topStoryItems.length)%topStoryItems.length;renderTopStorySlide();}
+document.addEventListener('click',e=>{
+ if(e.target&&e.target.id==='storyPrev')moveTopStory(-1);
+ if(e.target&&e.target.id==='storyNext')moveTopStory(1);
+ if(e.target&&e.target.dataset&&e.target.dataset.slide!==undefined){topStoryIndex=Number(e.target.dataset.slide);renderTopStorySlide();}
+});
 function renderNews(){
  const grid=document.getElementById('newsGrid');if(!newsCache.length){grid.innerHTML='<div class="empty"><strong>'+ui[currentLang].emptyTitle+'</strong>'+ui[currentLang].emptyText+'</div>';return}
  grid.innerHTML=newsCache.map(card).join('');
  const featured=newsCache.find(n=>n.is_featured)||newsCache[0], sides=newsCache.filter(n=>n.id!==featured.id).slice(0,2);
+ topStoryItems=[featured,...newsCache.filter(n=>n.slug!==featured.slug)].slice(0,5);
+ renderTopStorySlide();
  const hero=document.getElementById('heroLead');
- if(featured.cover_image_url){hero.style.backgroundImage='linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.04) 72%),url("'+String(featured.cover_image_url).replace(/["\\]/g,'')+'")';}
- document.getElementById('heroTitle').textContent=val(featured,'title_en','title_mr');
- document.getElementById('heroExcerpt').textContent=val(featured,'excerpt_en','excerpt_mr')||val(featured,'body_en','body_mr').slice(0,180);
- document.getElementById('heroLink').href='article.html?slug='+encodeURIComponent(featured.slug);
  if(sides[0]){document.getElementById('sideTitleOne').textContent=val(sides[0],'title_en','title_mr');document.getElementById('sideExcerptOne').textContent=val(sides[0],'excerpt_en','excerpt_mr');document.getElementById('sideOne').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[0].slug);if(sides[0].cover_image_url)document.getElementById('sideOne').style.borderTop='4px solid #c81924'}
  if(sides[1]){document.getElementById('sideTitleTwo').textContent=val(sides[1],'title_en','title_mr');document.getElementById('sideExcerptTwo').textContent=val(sides[1],'excerpt_en','excerpt_mr');document.getElementById('sideTwo').onclick=()=>location.href='article.html?slug='+encodeURIComponent(sides[1].slug);if(sides[1].cover_image_url)document.getElementById('sideTwo').style.borderTop='4px solid #c81924'}
  const list=document.getElementById('headlineList');if(list)list.innerHTML=newsCache.slice(0,6).map(n=>'<a class="headlineItem" href="article.html?slug='+encodeURIComponent(n.slug)+'">'+(n.cover_image_url?'<img class="headlineThumb" src="'+esc(n.cover_image_url)+'" alt="">':'<span class="headlineThumb"></span>')+'<span class="headlineCopy"><small>'+esc(catName(n.category_slug))+'</small><strong>'+esc(val(n,'title_en','title_mr'))+'</strong></span></a>').join('');
