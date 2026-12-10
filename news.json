@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T16:00:00+05:30",
+  "updated_at": "2026-12-10T15:36:20.444Z",
   "news": [
     {
       "slug": "maharashtra-upsc-style-recruitment-calendar-2026",
@@ -17,11 +17,15 @@
       "author_name": "Lokvarta Desk",
       "is_breaking": false,
       "is_featured": false,
-      "cover_image_url": null,
+      "cover_image_url": "https://m.economictimes.com/thumb/msid-129145898%2Cwidth-1600%2Cheight-900%2Cresizemode-4%2Cimgsize-176326/devendra-fadnavis-budget-2026.jpg",
       "source_references": [],
       "created_at": "2026-12-10T16:00:00+05:30",
       "updated_at": "2026-12-10T16:00:00+05:30",
-      "published_at": "2026-12-10T16:00:00+05:30"
+      "published_at": "2026-12-10T16:00:00+05:30",
+      "cover_image_alt": "Maharashtra Chief Minister Devendra Fadnavis at an official government event",
+      "cover_image_credit": "The Economic Times",
+      "cover_image_source_url": "https://m.economictimes.com/news/india/maharashtra-budget-2026-fadnavis-announces-crop-loan-waiver-up-to-rs-2-lakh-for-farmers-mukhyamantri-majhi-ladki-bahin-yojana/articleshow/129145958.cms",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "maharashtra-data-centres-treated-wastewater-environment-2026",
@@ -39,11 +43,15 @@
       "author_name": "Lokvarta Desk",
       "is_breaking": false,
       "is_featured": false,
-      "cover_image_url": null,
+      "cover_image_url": "https://i.cdn.newsbytesapp.com/images/l144_23541780332064.jpg",
       "source_references": [],
       "created_at": "2026-12-10T16:00:00+05:30",
       "updated_at": "2026-12-10T16:00:00+05:30",
-      "published_at": "2026-12-10T16:00:00+05:30"
+      "published_at": "2026-12-10T16:00:00+05:30",
+      "cover_image_alt": "Rows of servers inside a modern data centre",
+      "cover_image_credit": "NewsBytes",
+      "cover_image_source_url": "https://www.newsbytesapp.com/news/business/airtrunk-to-invest-21b-in-3gw-data-center-near-mumbai/tldr",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "maharashtra-illegal-mining-ten-times-royalty-penalty-2026",
@@ -61,11 +69,15 @@
       "author_name": "Lokvarta Desk",
       "is_breaking": false,
       "is_featured": false,
-      "cover_image_url": null,
+      "cover_image_url": "https://assets.upstox.com/content/assets/images/news/shutterstock2383397039-converted-from-jpg.webp",
       "source_references": [],
       "created_at": "2026-12-10T16:00:00+05:30",
       "updated_at": "2026-12-10T16:00:00+05:30",
-      "published_at": "2026-12-10T16:00:00+05:30"
+      "published_at": "2026-12-10T16:00:00+05:30",
+      "cover_image_alt": "Excavators operating at a rocky mineral quarry",
+      "cover_image_credit": "Upstox / Shutterstock",
+      "cover_image_source_url": "https://upstox.com/news/business-news/latest-updates/govt-introduces-5-000-crore-mining-reform-incentives-for-states-under-sasci/article-192706/",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "india-myanmar-coastal-shipping-agreement-cabinet-2026",
@@ -83,11 +95,15 @@
       "author_name": "Lokvarta Desk",
       "is_breaking": false,
       "is_featured": false,
-      "cover_image_url": null,
+      "cover_image_url": "https://mizzima.com/sites/default/files/styles/news_category_large_image/public/news-images/cargo-ship-and-port-cranes-are-docked-at-the-pansodan-jetty.jpg?itok=nEScarx7",
       "source_references": [],
       "created_at": "2026-12-10T16:00:00+05:30",
       "updated_at": "2026-12-10T16:00:00+05:30",
-      "published_at": "2026-12-10T16:00:00+05:30"
+      "published_at": "2026-12-10T16:00:00+05:30",
+      "cover_image_alt": "Cargo vessel docked beside port cranes",
+      "cover_image_credit": "Mizzima",
+      "cover_image_source_url": "https://mizzima.com/business-domestic/india-wants-coastal-shipping-myanmar",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "pavan-kapoor-next-foreign-secretary-india-2026",
@@ -105,11 +121,15 @@
       "author_name": "Lokvarta Desk",
       "is_breaking": false,
       "is_featured": true,
-      "cover_image_url": null,
+      "cover_image_url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202111/Pavan_Kapoor_1200x768.jpeg",
       "source_references": [],
       "created_at": "2026-12-10T16:00:00+05:30",
       "updated_at": "2026-12-10T16:00:00+05:30",
-      "published_at": "2026-12-10T16:00:00+05:30"
+      "published_at": "2026-12-10T16:00:00+05:30",
+      "cover_image_alt": "Indian Foreign Service diplomat Pavan Kapoor",
+      "cover_image_credit": "India Today",
+      "cover_image_source_url": "https://www.indiatoday.in/india/story/pavan-kapoor-appointed-india-ambassador-to-russia-1872222-2021-11-01",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "adani-karanja-terminal-acquisition-2026",
@@ -130,8 +150,12 @@
       "source_name": "Adani Ports – Official Release",
       "published_at": "2026-12-07T08:01:14.116045+00:00",
       "category_slug": "business",
-      "cover_image_url": null,
-      "source_references": []
+      "cover_image_url": "https://www.mercpl.com/upload/additional/dji0948_886789.jpg",
+      "source_references": [],
+      "cover_image_alt": "Entrance to Karanja Port in Raigad",
+      "cover_image_credit": "Mercantile Ports & Logistics",
+      "cover_image_source_url": "https://www.mercpl.com/gallery/Photo/inauguration-ceremony-march-8-2019/33",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "eetha-maatrubhumi-box-office-day-three-2026",
@@ -152,8 +176,12 @@
       "source_name": "The Indian Express",
       "published_at": "2026-12-07T08:01:14.116045+00:00",
       "category_slug": "entertainment",
-      "cover_image_url": null,
-      "source_references": []
+      "cover_image_url": "https://www.hindustantimes.com/ht-img/img/2026/03/16/cropped/1-1/Maatrubhoomi_1773649795678_1773649823353.jpg",
+      "source_references": [],
+      "cover_image_alt": "Promotional poster for the film Maatrubhumi",
+      "cover_image_credit": "Hindustan Times",
+      "cover_image_source_url": "https://www.hindustantimes.com/entertainment/bollywood/salman-khans-battle-of-galwan-is-now-maatrubhumi-title-changed-days-after-row-over-chinese-claim-apoorva-lakhia-101773649736316.html",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "ladakh-local-polls-congress-leads-2026",
@@ -174,8 +202,12 @@
       "source_name": "The Indian Express",
       "published_at": "2026-12-07T08:01:14.116045+00:00",
       "category_slug": "india",
-      "cover_image_url": null,
-      "source_references": []
+      "cover_image_url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202310/a-warning-for-the-bjp-133419910-16x9.jpg?VersionId=KEd0s5Qb4mZuuocX98gitIu5tA_l0.pe&size=690%3A388",
+      "source_references": [],
+      "cover_image_alt": "Political supporters celebrating after a Ladakh council election",
+      "cover_image_credit": "India Today",
+      "cover_image_source_url": "https://www.indiatoday.in/magazine/up-front/story/20231023-ladakh-council-election-a-warning-for-the-bjp-2448606-2023-10-13",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "supreme-court-key-hearings-december-7-2026",
@@ -196,8 +228,12 @@
       "source_name": "The Indian Express",
       "published_at": "2026-12-07T08:01:14.116045+00:00",
       "category_slug": "india",
-      "cover_image_url": null,
-      "source_references": []
+      "cover_image_url": "https://images.financialexpressdigital.com/2024/11/Supreme-Court-ANI-4.jpg?w=1600",
+      "source_references": [],
+      "cover_image_alt": "Supreme Court of India building in New Delhi",
+      "cover_image_credit": "ANI / Financial Express",
+      "cover_image_source_url": "https://www.financialexpress.com/india-news/even-ajmal-kasab-was-given-fair-trial-supreme-court-to-cbi-in-yasin-maliks-case/3671380/",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "maharashtra-delimitation-resolution-winter-session-2026",
@@ -218,8 +254,12 @@
       "source_name": "The Indian Express",
       "published_at": "2026-12-07T08:01:14.116045+00:00",
       "category_slug": "maharashtra",
-      "cover_image_url": null,
-      "source_references": []
+      "cover_image_url": "https://d1xx0c244jch9c.cloudfront.net/wp-content/uploads/2022/11/Nagpur-Vidhan-Bhavan.jpg",
+      "source_references": [],
+      "cover_image_alt": "Vidhan Bhavan building in Nagpur, Maharashtra",
+      "cover_image_credit": "Navbharat Live",
+      "cover_image_source_url": "https://navbharatlive.com/maharashtra/nagpur/makeover-of-vidhan-bhavan-nagpur-winter-session-835529.html",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "bandra-terminus-yellow-anacondas-case-2026",
@@ -240,8 +280,13 @@
       "source_name": "Hindustan Times",
       "published_at": "2026-12-07T08:01:14.116045+00:00",
       "category_slug": "maharashtra",
-      "cover_image_url": null,
-      "source_references": []
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bandra_Terminus_stationboard.jpg",
+      "source_references": [],
+      "cover_image_alt": "Bandra Terminus railway station sign in Mumbai",
+      "cover_image_credit": "Wikimedia Commons contributor; CC BY-SA (see file page)",
+      "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Bandra_Terminus_stationboard.jpg",
+      "cover_image_license": "Creative Commons; verify exact file-page terms before reuse",
+      "cover_image_rights_note": "Attribution/license information recorded; retain required attribution and comply with the linked license."
     },
     {
       "slug": "bmc-western-express-highway-traffic-study-2026",
@@ -262,8 +307,12 @@
       "source_name": "Hindustan Times",
       "published_at": "2026-12-07T08:01:14.116045+00:00",
       "category_slug": "maharashtra",
-      "cover_image_url": null,
-      "source_references": []
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Mumbai_03-2016_109_Western_Express_Highway_near_Bandra.jpg",
+      "source_references": [],
+      "cover_image_alt": "Western Express Highway near Bandra in Mumbai",
+      "cover_image_credit": "Wikimedia Commons contributor; file page attribution",
+      "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_109_Western_Express_Highway_near_Bandra.jpg",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "mumbai-bmc-water-conservation-restrictions-2026",
@@ -284,8 +333,12 @@
       "source_name": "Hindustan Times",
       "published_at": "2026-12-07T08:01:14.116045+00:00",
       "category_slug": "maharashtra",
-      "cover_image_url": null,
-      "source_references": []
+      "cover_image_url": "https://www.mumbailive.com/images/media/images/images_1563546032709_Modak_Sagar.jpg",
+      "source_references": [],
+      "cover_image_alt": "Modak Sagar reservoir dam, one of Mumbai's water resources",
+      "cover_image_credit": "Mumbai Live",
+      "cover_image_source_url": "https://www.mumbailive.com/en/environment/seven-water-resources-dams-and-lakes-that-supply-water-to-mumbai-37854",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "isharani-baruah-guwahati-masters-title-2026",
@@ -306,8 +359,12 @@
       "source_name": "The Sentinel Assam",
       "published_at": "2026-12-07T08:01:14.116045+00:00",
       "category_slug": "sports",
-      "cover_image_url": null,
-      "source_references": []
+      "cover_image_url": "https://images.indianexpress.com/2024/04/Isharani-Baruah-in-action-at-Guwahati-Masters-2023-CROP.jpg",
+      "source_references": [],
+      "cover_image_alt": "Badminton player Isharani Baruah competing on court",
+      "cover_image_credit": "The Indian Express",
+      "cover_image_source_url": "https://indianexpress.com/article/sports/badminton/uber-cup-isharani-baruah-jump-smash-akane-yamaguchi-9293783/",
+      "cover_image_rights_note": "Third-party editorial image. Publisher/source credit recorded; confirm reuse permissions or applicable terms before commercial reuse."
     },
     {
       "slug": "gukesh-sindarov-game-ten-draw-2026",
@@ -328,8 +385,13 @@
       "source_name": "The Indian Express",
       "published_at": "2026-12-07T08:01:14.116045+00:00",
       "category_slug": "sports",
-      "cover_image_url": null,
-      "source_references": []
+      "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chess_tournament.jpg",
+      "source_references": [],
+      "cover_image_alt": "Players competing in a chess tournament",
+      "cover_image_credit": "Chessindia via Wikimedia Commons; CC BY 4.0",
+      "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Chess_tournament.jpg",
+      "cover_image_license": "Creative Commons Attribution 4.0 International",
+      "cover_image_rights_note": "Attribution/license information recorded; retain required attribution and comply with the linked license."
     }
   ]
 }
