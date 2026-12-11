@@ -2907,8 +2907,13 @@
         "https://indianexpress.com/section/cities/education/"
       ],
       "created_at": "2026-12-11T22:30:12+05:30",
-      "updated_at": "2026-12-11T22:30:12+05:30",
-      "published_at": "2026-12-11T22:30:12+05:30"
+      "updated_at": "2026-12-11T23:00:00+05:30",
+      "published_at": "2026-12-11T22:30:12+05:30",
+      "cover_image_url": "https://images.indianexpress.com/2026/10/AI-courses-by-IIMs.jpg?w=1024",
+      "cover_image_alt": "भारतीय व्यवस्थापन संस्थांमधील कृत्रिम बुद्धिमत्ता विषयक अभ्यासक्रमांचे प्रतिनिधिक छायाचित्र",
+      "cover_image_credit": "The Indian Express",
+      "cover_image_source_url": "https://indianexpress.com/article/education/artificial-intelligence-certification-courses-2026-iim-ahmedabad-bangalore-calcutta-kozhikode-lucknow-fees-duration-2026-10936055/",
+      "cover_image_rights_note": "छायाचित्र The Indian Express कडून; मूळ छायाचित्राचे हक्क संबंधित हक्कधारकांकडेच राहतात. वापर लागू परवानगी व कॉपीराइट/fair-dealing नियमांच्या अधीन."
     },
     {
       "slug": "new-aiims-research-output-84-percent-growth-2026",
