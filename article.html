@@ -35,7 +35,7 @@ function renderArticle(){
  document.getElementById('langEn').addEventListener('click',()=>{if(hasEn){currentLang='en';localStorage.setItem('lokvarta-language','en');renderArticle()}});
 }
 (async()=>{
- const slug=new URLSearchParams(location.search).get('slug');
+ const slug=new URLSearchParams(location.search).get('slug') || location.pathname.split('/').filter(Boolean).pop();
  if(!slug){document.getElementById('article').innerHTML='<div class="error">News article not found.</div>';return}
  try{const response=await fetch('./news.json?updated='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('News file could not be loaded');const payload=await response.json();const n=(payload.news||[]).find(item=>item.slug===slug&&item.status==='published');
  if(!n){document.getElementById('article').innerHTML='<div class="error"><h2>This news article is currently unavailable.</h2><a href="/">Return to homepage</a></div>';return}
