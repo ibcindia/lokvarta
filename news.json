@@ -3159,8 +3159,13 @@
         "https://www.who.int/"
       ],
       "created_at": "2026-12-11T22:30:12+05:30",
-      "updated_at": "2026-12-11T22:30:12+05:30",
-      "published_at": "2026-12-11T22:30:12+05:30"
+      "updated_at": "2026-12-12T00:15:00+05:30",
+      "published_at": "2026-12-11T22:30:12+05:30",
+      "cover_image_url": "https://cdn.who.int/media/images/default-source/headquarters/teams/uhc-healthier-populations-(hep)/environment-climate-change-and-health-(ech)/water-sanitation-hygiene-and-health-(wsh)/hand-hygiene.tmb-1920v.jpg?sfvrsn=5dc36e9d_12",
+      "cover_image_alt": "हात स्वच्छ धुण्याच्या आरोग्यविषयक महत्त्वाबाबत WHOचे प्रतिनिधिक छायाचित्र",
+      "cover_image_credit": "World Health Organization (WHO)",
+      "cover_image_source_url": "https://www.who.int/",
+      "cover_image_rights_note": "WHOच्या संकेतस्थळावरील छायाचित्र. कॉपीराइट व पुनर्वापराच्या अटी WHOच्या लागू असलेल्या धोरणांनुसार तपासाव्यात."
     }
   ]
 }
