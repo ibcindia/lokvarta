@@ -3174,13 +3174,13 @@
         "https://www.who.int/"
       ],
       "created_at": "2026-12-11T22:30:12+05:30",
-      "updated_at": "2026-12-12T00:15:00+05:30",
+      "updated_at": "2026-12-12T01:24:00+05:30",
       "published_at": "2026-12-11T22:30:12+05:30",
-      "cover_image_url": "https://cdn.who.int/media/images/default-source/headquarters/teams/uhc-healthier-populations-(hep)/environment-climate-change-and-health-(ech)/water-sanitation-hygiene-and-health-(wsh)/hand-hygiene.tmb-1920v.jpg?sfvrsn=5dc36e9d_12",
-      "cover_image_alt": "हात स्वच्छ धुण्याच्या आरोग्यविषयक महत्त्वाबाबत WHOचे प्रतिनिधिक छायाचित्र",
-      "cover_image_credit": "World Health Organization (WHO)",
-      "cover_image_source_url": "https://www.who.int/",
-      "cover_image_rights_note": "WHOच्या संकेतस्थळावरील छायाचित्र. कॉपीराइट व पुनर्वापराच्या अटी WHOच्या लागू असलेल्या धोरणांनुसार तपासाव्यात."
+      "cover_image_url": "https://raw.githubusercontent.com/ibcindia/lokvarta/main/images/WHO%20Estimates%20Water%20and%20Sanitation%20Improvements%20Saved%203.8%20Million%20Lives%20Since%202000.png",
+      "cover_image_alt": "पाणी आणि स्वच्छता सुविधांमुळे टाळता आलेल्या मृत्यूंबाबत WHOच्या बातमीसाठी वापरकर्त्याने दिलेले छायाचित्र",
+      "cover_image_credit": "प्रतिमा स्रोत: वापरकर्त्याने दिलेली LOKVARTA GitHub प्रतिमा",
+      "cover_image_source_url": "https://github.com/ibcindia/lokvarta/blob/main/images/WHO%20Estimates%20Water%20and%20Sanitation%20Improvements%20Saved%203.8%20Million%20Lives%20Since%202000.png",
+      "cover_image_rights_note": "वापरकर्त्याने दिलेली प्रतिमा. पुनर्वापराचे अधिकार व परवानगी स्वतंत्रपणे तपासावीत."
     }
   ]
 }
