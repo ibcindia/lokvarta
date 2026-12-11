@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:36:59+05:30",
+  "updated_at": "2026-12-11T16:01:00+05:30",
   "news": [
     {
       "slug": "maharashtra-534-unauthorised-schools-action-2026",
@@ -1630,6 +1630,239 @@
       "published_at": "2026-12-11T12:39:47+05:30",
       "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Inside_the_Supreme_Court_of_India._01.jpg",
       "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Inside_the_Supreme_Court_of_India._01.jpg"
+    },
+    {
+      "slug": "rbi-draft-nbfc-shareholding-control-directions-2026",
+      "status": "published",
+      "language": "en,mr",
+      "category_slug": "business",
+      "title_en": "RBI Invites Comments on Draft Rules for NBFC Shareholding and Control",
+      "title_mr": "NBFC मधील भागभांडवल आणि नियंत्रणाबाबत RBI कडून नव्या मसुदा नियमांवर अभिप्राय मागवला",
+      "excerpt_en": "The Reserve Bank of India has proposed amendments to its framework governing acquisition of shareholding or control in non-banking financial companies, inviting public comments until December 31, 2026.",
+      "excerpt_mr": "भारतीय रिझर्व्ह बँकेने बिगर-बँकिंग वित्तीय कंपन्यांमधील (NBFC) भागभांडवल किंवा नियंत्रण संपादन करण्यासंबंधीच्या नियमांमध्ये बदल सुचवणारा मसुदा प्रसिद्ध केला आहे. या प्रस्तावावर ३१ डिसेंबर २०२६ पर्यंत अभिप्राय मागवण्यात आले आहेत.",
+      "body_en": "The Reserve Bank of India (RBI) on December 10 released draft amendments to its directions governing the acquisition of shareholding or control in non-banking financial companies. The central bank said the move is intended to improve regulatory clarity and ensure that persons holding significant stakes in NBFCs remain fit and proper.\n\nThe draft framework seeks to strengthen scrutiny of ownership and control changes, including the assessment of significant shareholders and beneficial ownership. RBI has invited regulated entities, stakeholders and members of the public to submit comments by December 31, 2026 through its consultation channels or by email.\n\nThe proposal is at the draft stage. It should not be treated as a final regulatory change until RBI completes the consultation process and issues the applicable directions.",
+      "body_mr": "भारतीय रिझर्व्ह बँकेने १० डिसेंबर रोजी बिगर-बँकिंग वित्तीय कंपन्यांमधील (NBFC) भागभांडवल किंवा नियंत्रण संपादन करण्यासंबंधीच्या विद्यमान निर्देशांमध्ये सुधारणा सुचवणारा मसुदा प्रसिद्ध केला. NBFC मधील महत्त्वपूर्ण हिस्सा धारण करणाऱ्या व्यक्तींची पात्रता आणि विश्वासार्हता सातत्याने तपासली जावी, तसेच नियामक चौकट अधिक स्पष्ट व्हावी, हा या प्रस्तावामागील उद्देश असल्याचे RBI ने म्हटले आहे.\n\nमालकी हक्क, नियंत्रणातील बदल, महत्त्वपूर्ण भागधारक आणि लाभार्थी मालकी यांची तपासणी अधिक प्रभावी करण्यावर मसुद्यात भर आहे. RBI ने वित्तीय संस्था, संबंधित घटक आणि सर्वसामान्य नागरिकांकडून ३१ डिसेंबर २०२६ पर्यंत अभिप्राय मागवले आहेत.\n\nहा अद्याप मसुदा असून अंतिम नियम म्हणून लागू झालेला नाही. अभिप्राय प्रक्रियेनंतर RBI अंतिम निर्देश जारी करेल.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+      "source_name": "Reserve Bank of India",
+      "author_name": "LOKVARTA Business Desk",
+      "is_breaking": false,
+      "is_featured": false,
+      "source_references": [
+        {
+          "title": "RBI press release – Draft NBFC shareholding/control directions",
+          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171"
+        },
+        {
+          "title": "RBI draft directions",
+          "url": "https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5254"
+        }
+      ],
+      "cover_image_url": "",
+      "cover_image_alt": "भारतीय रिझर्व्ह बँकेची इमारत – प्रतिनिधिक छायाचित्र; फोटो अधिकार पडताळणी बाकी.",
+      "cover_image_credit": "Photo not embedded; rights-cleared representative image pending.",
+      "cover_image_source_url": "",
+      "cover_image_rights_note": "प्रतिनिधिक फोटोसाठी पुनर्वापर परवानगी आणि परवाना पडताळणी बाकी. परवानगी नसलेले तृतीय-पक्ष फोटो प्रकाशित केलेले नाहीत.",
+      "created_at": "2026-12-11T16:01:00+05:30",
+      "updated_at": "2026-12-11T16:01:00+05:30",
+      "published_at": "2026-12-11T16:01:00+05:30"
+    },
+    {
+      "slug": "cumi-infineon-silicon-carbide-wafer-india-2026",
+      "status": "published",
+      "language": "en,mr",
+      "category_slug": "business",
+      "title_en": "CUMI and Infineon Partner for $141 Million Silicon Carbide Wafer Facility in India",
+      "title_mr": "भारतात सिलिकॉन कार्बाइड वेफर प्रकल्पासाठी CUMI आणि Infineon यांची १४१ दशलक्ष डॉलरची भागीदारी",
+      "excerpt_en": "Carborundum Universal and Infineon have signed a strategic partnership to develop a silicon carbide substrate wafer facility in India, subject to government funding support and approvals.",
+      "excerpt_mr": "Carborundum Universal Limited (CUMI) आणि जर्मनीतील Infineon Technologies यांनी भारतात सिलिकॉन कार्बाइड सब्स्ट्रेट वेफर उत्पादन सुविधा उभारण्यासाठी धोरणात्मक भागीदारी केली आहे. सुमारे १४१ दशलक्ष डॉलरची गुंतवणूक प्रस्तावित असून प्रकल्प सरकारी आर्थिक सहाय्य आणि मंजुरीवर अवलंबून आहे.",
+      "body_en": "Carborundum Universal Limited (CUMI), part of the Murugappa Group, and Germany-based Infineon Technologies AG announced a strategic partnership on December 10 to establish a silicon carbide (SiC) substrate wafer manufacturing facility in India. The proposed investment is around US$141 million.\n\nCUMI will build, own and operate the proposed facility, while Infineon will contribute technical expertise in crystal growth and its proprietary Cold Split technology. Infineon is also expected to be a key customer for the wafers. SiC is used in high-power applications including electric vehicles, fast-charging systems, trains, renewable energy, power infrastructure and AI data centres.\n\nCUMI has submitted the project for consideration under India Semiconductor Mission 2.0. The company’s exchange filing makes clear that implementation is subject to central and state government funding support and other required approvals. The facility is therefore a proposed project, not yet an operational plant.",
+      "body_mr": "मुरुगप्पा समूहातील Carborundum Universal Limited (CUMI) आणि जर्मनीतील Infineon Technologies AG यांनी १० डिसेंबर रोजी भारतात सिलिकॉन कार्बाइड (SiC) सब्स्ट्रेट वेफर उत्पादन सुविधा उभारण्यासाठी धोरणात्मक भागीदारी जाहीर केली. या प्रकल्पासाठी सुमारे १४१ दशलक्ष अमेरिकी डॉलरची गुंतवणूक प्रस्तावित आहे.\n\nप्रस्तावित सुविधा CUMI उभारणार, तिची मालकी राखणार आणि संचालन करणार आहे. Infineon क्रिस्टल ग्रोथ प्रक्रियेतील तांत्रिक कौशल्य तसेच स्वतःचे Cold Split तंत्रज्ञान उपलब्ध करून देणार आहे. कंपनी या वेफर्सची महत्त्वाची ग्राहकही असेल. इलेक्ट्रिक वाहने, जलद चार्जिंग, रेल्वे, अक्षय ऊर्जा, वीज पायाभूत सुविधा आणि AI डेटा सेंटरमध्ये SiC तंत्रज्ञानाचा वापर होतो.\n\nCUMI ने हा प्रकल्प India Semiconductor Mission 2.0 अंतर्गत आर्थिक सहाय्याच्या विचारार्थ सादर केला आहे. कंपनीच्या शेअर बाजारातील निवेदनानुसार केंद्र आणि राज्य सरकारची आर्थिक मदत तसेच आवश्यक मंजुरी मिळाल्यानंतरच प्रकल्पाची अंमलबजावणी होईल. त्यामुळे हा प्रस्तावित प्रकल्प आहे; सुरू झालेला कारखाना नाही.",
+      "source_url": "https://www.infineon.com/press-release/2026/infpr202612-040",
+      "source_name": "Infineon Technologies; CUMI exchange filing",
+      "author_name": "LOKVARTA Business Desk",
+      "is_breaking": false,
+      "is_featured": false,
+      "source_references": [
+        {
+          "title": "Infineon official press release, December 10, 2026",
+          "url": "https://www.infineon.com/press-release/2026/infpr202612-040"
+        },
+        {
+          "title": "CUMI exchange filing",
+          "url": "https://nsearchives.nseindia.in/corporate/CARBORUNIV_10122026193936_reg_30_sd.pdf"
+        }
+      ],
+      "cover_image_url": "",
+      "cover_image_alt": "सिलिकॉन कार्बाइड सेमीकंडक्टर वेफर – प्रतिनिधिक छायाचित्र; फोटो अधिकार पडताळणी बाकी.",
+      "cover_image_credit": "Photo not embedded; rights-cleared representative image pending.",
+      "cover_image_source_url": "",
+      "cover_image_rights_note": "प्रतिनिधिक फोटोसाठी पुनर्वापर परवानगी आणि परवाना पडताळणी बाकी. परवानगी नसलेले तृतीय-पक्ष फोटो प्रकाशित केलेले नाहीत.",
+      "created_at": "2026-12-11T16:01:00+05:30",
+      "updated_at": "2026-12-11T16:01:00+05:30",
+      "published_at": "2026-12-11T16:01:00+05:30"
+    },
+    {
+      "slug": "au-small-finance-bank-qip-6000-crore-2026",
+      "status": "published",
+      "language": "en,mr",
+      "category_slug": "business",
+      "title_en": "AU Small Finance Bank Raises ₹6,000 Crore Through QIP",
+      "title_mr": "AU Small Finance Bank ने QIP द्वारे उभारले ६,००० कोटी रुपये",
+      "excerpt_en": "AU Small Finance Bank completed a ₹6,000-crore qualified institutional placement after strong demand from domestic and global investors.",
+      "excerpt_mr": "AU Small Finance Bank ने Qualified Institutional Placement (QIP) द्वारे ६,००० कोटी रुपये उभारले आहेत. बँकेच्या इतिहासातील ही सर्वात मोठी इक्विटी भांडवल उभारणी असून गुंतवणूकदारांकडून मोठी मागणी नोंदवण्यात आली.",
+      "body_en": "AU Small Finance Bank announced on December 10 that it had completed a ₹6,000-crore Qualified Institutional Placement (QIP), the largest equity capital raise in the bank’s history. The issue was launched on December 7 with a base size of ₹4,000 crore and attracted bids exceeding ₹19,000 crore, according to the bank.\n\nFollowing strong demand, the bank exercised the full ₹2,000-crore greenshoe option. The Capital Raising Committee fixed the issue price at ₹960 per share and approved the allotment of 6.25 crore equity shares to 58 investors.\n\nThe bank said the fresh capital would support its medium-term growth plans. On a pro forma basis as of September 30, 2026, the capital infusion takes its net worth above ₹27,000 crore and capital adequacy ratio above 23%. These are figures stated by the bank in its release.",
+      "body_mr": "AU Small Finance Bank ने १० डिसेंबर रोजी Qualified Institutional Placement (QIP) द्वारे ६,००० कोटी रुपये उभारणी पूर्ण केल्याचे जाहीर केले. बँकेच्या इतिहासातील ही सर्वात मोठी इक्विटी भांडवल उभारणी असल्याचे प्रसिद्धिपत्रकात नमूद आहे. हा इश्यू ७ डिसेंबर रोजी ४,००० कोटी रुपयांच्या मूळ आकारासह सुरू झाला होता. बँकेच्या म्हणण्यानुसार त्याला १९,००० कोटी रुपयांहून अधिक बोली मिळाल्या.\n\nगुंतवणूकदारांचा प्रतिसाद पाहून बँकेने २,००० कोटी रुपयांचा ग्रीनशू पर्याय पूर्ण वापरला. प्रति शेअर ९६० रुपये या दराने ६.२५ कोटी समभागांचे ५८ गुंतवणूकदारांना वाटप मंजूर करण्यात आले.\n\nनवीन भांडवलाचा वापर मध्यमकालीन विकास योजनांसाठी केला जाणार असल्याचे बँकेने सांगितले. ३० सप्टेंबर २०२६ च्या प्रो-फॉर्मा आकडेवारीनुसार या भांडवलामुळे बँकेचे निव्वळ मूल्य २७,००० कोटी रुपयांपेक्षा आणि भांडवल पर्याप्तता गुणोत्तर २३ टक्क्यांपेक्षा अधिक होईल, असे बँकेच्या प्रसिद्धिपत्रकात म्हटले आहे.",
+      "source_url": "https://www.au.bank.in/pdfs/press-release/2026/Media-Release-QIP.pdf",
+      "source_name": "AU Small Finance Bank – Official Press Release",
+      "author_name": "LOKVARTA Business Desk",
+      "is_breaking": false,
+      "is_featured": false,
+      "source_references": [
+        {
+          "title": "AU Small Finance Bank official QIP press release",
+          "url": "https://www.au.bank.in/pdfs/press-release/2026/Media-Release-QIP.pdf"
+        }
+      ],
+      "cover_image_url": "",
+      "cover_image_alt": "AU Small Finance Bank शाखेची इमारत – प्रतिनिधिक छायाचित्र; फोटो अधिकार पडताळणी बाकी.",
+      "cover_image_credit": "Photo not embedded; rights-cleared representative image pending.",
+      "cover_image_source_url": "",
+      "cover_image_rights_note": "प्रतिनिधिक फोटोसाठी पुनर्वापर परवानगी आणि परवाना पडताळणी बाकी. परवानगी नसलेले तृतीय-पक्ष फोटो प्रकाशित केलेले नाहीत.",
+      "created_at": "2026-12-11T16:01:00+05:30",
+      "updated_at": "2026-12-11T16:01:00+05:30",
+      "published_at": "2026-12-11T16:01:00+05:30"
+    },
+    {
+      "slug": "sebi-error-account-transactions-consultation-2026",
+      "status": "published",
+      "language": "en,mr",
+      "category_slug": "business",
+      "title_en": "SEBI Seeks Public Feedback on Error-Account Transaction Disincentives",
+      "title_mr": "चुकीच्या व्यवहारांवरील आर्थिक दंडाबाबत SEBI कडून अभिप्राय मागवला",
+      "excerpt_en": "SEBI has issued a consultation paper examining financial disincentives linked to error-account transactions by market intermediaries.",
+      "excerpt_mr": "शेअर बाजारातील मध्यस्थांकडून चुकून नोंदवलेल्या व्यवहारांशी संबंधित आर्थिक दंडाच्या चौकटीचा आढावा घेण्यासाठी SEBI ने सल्लामसलत पत्र प्रसिद्ध केले आहे.",
+      "body_en": "The Securities and Exchange Board of India (SEBI) issued a consultation paper on December 10 titled “Review of Financial Disincentives w.r.t. Error Account Transactions”. The paper examines the framework applied when a broker or market intermediary mistakenly executes a client transaction and subsequently transfers or closes it through an error account.\n\nThe consultation seeks views on the treatment of financial gains and the disincentives applicable in such cases. The issue is relevant to market intermediaries because error-account handling must not create incentives for improper trading or weaken investor protection.\n\nSEBI has invited public comments through its consultation process. The paper is a proposal for feedback; it does not by itself establish a new final rule. Market participants should refer to SEBI’s official consultation document for the exact questions and submission process.",
+      "body_mr": "भारतीय प्रतिभूती आणि विनिमय मंडळाने (SEBI) १० डिसेंबर रोजी “Review of Financial Disincentives w.r.t. Error Account Transactions” या विषयावर सल्लामसलत पत्र प्रसिद्ध केले. ब्रोकर किंवा बाजारातील मध्यस्थांकडून ग्राहकाच्या खात्यात चुकून व्यवहार नोंदवला गेल्यास आणि नंतर तो Error Account मधून बंद किंवा समायोजित केल्यास लागू होणाऱ्या आर्थिक दंडाच्या चौकटीचा या पत्रात आढावा घेतला आहे.\n\nअशा व्यवहारांतून निर्माण होणाऱ्या आर्थिक फायद्याचे व्यवस्थापन आणि संबंधित आर्थिक प्रतिबंध कसे असावेत, यावर SEBI ने मते मागवली आहेत. चुकीच्या व्यवहारांमुळे अनुचित व्यापाराला प्रोत्साहन मिळू नये आणि गुंतवणूकदारांचे संरक्षण कमकुवत होऊ नये, हा या चर्चेचा महत्त्वाचा भाग आहे.\n\nSEBI ने अधिकृत सल्लामसलत प्रक्रियेद्वारे अभिप्राय मागवले आहेत. हे सल्लामसलत पत्र आहे; त्यातून नवीन अंतिम नियम तत्काळ लागू झाल्याचे समजू नये. नेमके प्रश्न आणि अभिप्राय सादर करण्याची पद्धत जाणून घेण्यासाठी SEBI चे मूळ दस्तऐवज पाहावे.",
+      "source_url": "https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-review-of-financial-disincentives-w-r-t-error-account-transactions_106208.html",
+      "source_name": "Securities and Exchange Board of India",
+      "author_name": "LOKVARTA Business Desk",
+      "is_breaking": false,
+      "is_featured": false,
+      "source_references": [
+        {
+          "title": "SEBI official consultation paper, December 10, 2026",
+          "url": "https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-review-of-financial-disincentives-w-r-t-error-account-transactions_106208.html"
+        }
+      ],
+      "cover_image_url": "",
+      "cover_image_alt": "SEBI मुख्यालयाची इमारत – प्रतिनिधिक छायाचित्र; फोटो अधिकार पडताळणी बाकी.",
+      "cover_image_credit": "Photo not embedded; rights-cleared representative image pending.",
+      "cover_image_source_url": "",
+      "cover_image_rights_note": "प्रतिनिधिक फोटोसाठी पुनर्वापर परवानगी आणि परवाना पडताळणी बाकी. परवानगी नसलेले तृतीय-पक्ष फोटो प्रकाशित केलेले नाहीत.",
+      "created_at": "2026-12-11T16:01:00+05:30",
+      "updated_at": "2026-12-11T16:01:00+05:30",
+      "published_at": "2026-12-11T16:01:00+05:30"
+    },
+    {
+      "slug": "heritage-foods-automated-paneer-plant-75-crore-2026",
+      "status": "published",
+      "language": "en,mr",
+      "category_slug": "business",
+      "title_en": "Heritage Foods Opens ₹75-Crore Automated Paneer Facility Near Tirupati",
+      "title_mr": "Heritage Foods कडून तिरुपतीजवळ ७५ कोटींचा स्वयंचलित पनीर प्रकल्प सुरू",
+      "excerpt_en": "Heritage Foods has inaugurated a fully automated paneer production facility at its Gokul plant near Tirupati, increasing its total paneer capacity to 34 tonnes per day.",
+      "excerpt_mr": "Heritage Foods ने आंध्र प्रदेशातील तिरुपतीजवळील Gokul Plant येथे ७५ कोटी रुपयांची पूर्णपणे स्वयंचलित पनीर उत्पादन सुविधा सुरू केली आहे. यामुळे कंपनीची एकूण पनीर उत्पादन क्षमता दररोज ३४ मेट्रिक टन झाली आहे.",
+      "body_en": "Heritage Foods Limited inaugurated a new fully automated paneer production facility at its Gokul Plant near Tirupati, Andhra Pradesh, on December 10. The company informed the stock exchanges that the facility represents an investment of ₹75 crore.\n\nThe new unit has a finished paneer production capacity of one metric tonne per hour and milk-processing throughput of 7,500 litres per hour. With the addition, the company’s total paneer manufacturing capacity has increased to 34 metric tonnes per day. The plant uses an automated PLC-controlled batch-cum-continuous hybrid process architecture.\n\nHeritage Foods said that, upon reaching full operational capacity, the facility is expected to generate annual net realisation revenue of approximately ₹280 crore. This is a company estimate and will depend on utilisation, demand and market conditions.",
+      "body_mr": "Heritage Foods Limited ने १० डिसेंबर रोजी आंध्र प्रदेशातील तिरुपतीजवळील Gokul Plant येथे नवीन पूर्णपणे स्वयंचलित पनीर उत्पादन सुविधा सुरू केली. कंपनीने शेअर बाजाराला दिलेल्या निवेदनात या प्रकल्पासाठी ७५ कोटी रुपयांची गुंतवणूक केल्याचे म्हटले आहे.\n\nनवीन युनिटची तयार पनीर उत्पादन क्षमता प्रति तास एक मेट्रिक टन असून दूध प्रक्रिया क्षमता प्रति तास ७,५०० लिटर आहे. या सुविधेमुळे कंपनीची एकूण पनीर उत्पादन क्षमता दररोज ३४ मेट्रिक टन झाली आहे. उत्पादन प्रक्रियेत PLC-नियंत्रित स्वयंचलित बॅच-कम-कंटिन्युअस हायब्रिड प्रणालीचा वापर केला आहे.\n\nपूर्ण क्षमतेने कार्य सुरू झाल्यानंतर या सुविधेतून वार्षिक सुमारे २८० कोटी रुपयांचा निव्वळ महसूल मिळण्याची अपेक्षा असल्याचे कंपनीने म्हटले आहे. हा कंपनीचा अंदाज असून प्रत्यक्ष महसूल उत्पादन क्षमतेचा वापर, मागणी आणि बाजारस्थितीवर अवलंबून राहील.",
+      "source_url": "https://www.heritagefoods.in/",
+      "source_name": "Heritage Foods Limited; NSE/BSE filing",
+      "author_name": "LOKVARTA Business Desk",
+      "is_breaking": false,
+      "is_featured": false,
+      "source_references": [
+        {
+          "title": "Heritage Foods exchange press release, December 10, 2026",
+          "url": "https://www.heritagefoods.in/"
+        },
+        {
+          "title": "Exchange announcement summary",
+          "url": "https://www.moneycontrol.com/company-notices/heritagefoods/notices/HFI/"
+        }
+      ],
+      "cover_image_url": "",
+      "cover_image_alt": "Heritage Foods Gokul dairy plant – प्रतिनिधिक छायाचित्र; फोटो अधिकार पडताळणी बाकी.",
+      "cover_image_credit": "Photo not embedded; rights-cleared representative image pending.",
+      "cover_image_source_url": "",
+      "cover_image_rights_note": "प्रतिनिधिक फोटोसाठी पुनर्वापर परवानगी आणि परवाना पडताळणी बाकी. परवानगी नसलेले तृतीय-पक्ष फोटो प्रकाशित केलेले नाहीत.",
+      "created_at": "2026-12-11T16:01:00+05:30",
+      "updated_at": "2026-12-11T16:01:00+05:30",
+      "published_at": "2026-12-11T16:01:00+05:30"
+    },
+    {
+      "slug": "indian-stock-market-weekly-gains-december-11-2026",
+      "status": "published",
+      "language": "en,mr",
+      "category_slug": "business",
+      "title_en": "Indian Benchmarks End Higher; Nifty Gains 0.79% and Sensex 0.91%",
+      "title_mr": "भारतीय शेअर बाजारात तेजी; निफ्टी ०.७९ तर सेन्सेक्स ०.९१ टक्क्यांनी वधारला",
+      "excerpt_en": "Indian equity benchmarks ended higher on December 11, extending weekly gains as lower crude prices helped offset concerns over global markets and US interest rates.",
+      "excerpt_mr": "११ डिसेंबर रोजी भारतीय शेअर बाजारात तेजी नोंदवण्यात आली. निफ्टी ५० मध्ये ०.७९ टक्के आणि सेन्सेक्समध्ये ०.९१ टक्के वाढ झाली. कच्च्या तेलाच्या किमतीतील घसरणीमुळे बाजाराला आधार मिळाल्याचे Reuters ने नमूद केले.",
+      "body_en": "Indian equity benchmarks ended higher on Friday, December 11, extending their weekly gains despite weakness across several Asian markets. According to Reuters, the Nifty 50 rose 0.79% to close at 25,921.80, while the BSE Sensex gained 0.91% to 84,605.19. Both benchmarks were up about 1% for the week.\n\nA decline in Brent crude prices helped ease concerns about India’s import bill and imported inflation. Reuters reported that Brent fell around 4.5% to about US$86 a barrel, its lowest level in more than three months. Lower crude prices can support India, a major oil importer, by reducing external cost pressures.\n\nHowever, global interest-rate expectations, foreign investment flows and volatility in technology shares remain important risks for the market. The index movement is a report of the trading session and should not be interpreted as an investment recommendation.",
+      "body_mr": "शुक्रवार, ११ डिसेंबर रोजी भारतीय शेअर बाजारातील प्रमुख निर्देशांक वाढीसह बंद झाले. Reuters च्या वृत्तानुसार निफ्टी ५० मध्ये ०.७९ टक्के वाढ होऊन तो २५,९२१.८० अंकांवर बंद झाला. BSE सेन्सेक्स ०.९१ टक्क्यांनी वाढून ८४,६०५.१९ अंकांवर पोहोचला. आठवड्याच्या पातळीवर दोन्ही निर्देशांक सुमारे एक टक्का वधारले.\n\nब्रेंट कच्च्या तेलाच्या किमतीत झालेली घसरण बाजारासाठी दिलासादायक ठरली. Reuters नुसार ब्रेंटचा दर सुमारे ४.५ टक्क्यांनी घसरून प्रति बॅरल ८६ अमेरिकी डॉलरच्या आसपास आला. भारत मोठ्या प्रमाणावर कच्चे तेल आयात करत असल्याने तेलाच्या किमती कमी झाल्यास आयात खर्च आणि आयातीतून येणाऱ्या महागाईचा दबाव कमी होण्यास मदत होऊ शकते.\n\nतथापि, जागतिक व्याजदरांची दिशा, परदेशी गुंतवणुकीचा प्रवाह आणि तंत्रज्ञान क्षेत्रातील अस्थिरता यांचा बाजारावर परिणाम होऊ शकतो. ही बाजारस्थितीची बातमी आहे; गुंतवणुकीची शिफारस नाही.",
+      "source_url": "https://www.reuters.com/world/india/indian-shares-set-open-lower-us-rate-worries-weigh-ai-unwind-drags-asia-2026-12-11/",
+      "source_name": "Reuters",
+      "author_name": "LOKVARTA Business Desk",
+      "is_breaking": false,
+      "is_featured": false,
+      "source_references": [
+        {
+          "title": "Reuters – Indian shares log weekly gains, December 11, 2026",
+          "url": "https://www.reuters.com/world/india/indian-shares-set-open-lower-us-rate-worries-weigh-ai-unwind-drags-asia-2026-12-11/"
+        }
+      ],
+      "cover_image_url": "",
+      "cover_image_alt": "Bombay Stock Exchange इमारत – प्रतिनिधिक छायाचित्र; फोटो अधिकार पडताळणी बाकी.",
+      "cover_image_credit": "Photo not embedded; rights-cleared representative image pending.",
+      "cover_image_source_url": "",
+      "cover_image_rights_note": "प्रतिनिधिक फोटोसाठी पुनर्वापर परवानगी आणि परवाना पडताळणी बाकी. परवानगी नसलेले तृतीय-पक्ष फोटो प्रकाशित केलेले नाहीत.",
+      "created_at": "2026-12-11T16:01:00+05:30",
+      "updated_at": "2026-12-11T16:01:00+05:30",
+      "published_at": "2026-12-11T16:01:00+05:30"
+    },
+    {
+      "slug": "oravel-stays-oyo-ipo-opens-december-11-2026",
+      "status": "published",
+      "language": "en,mr",
+      "category_slug": "business",
+      "title_en": "OYO Parent Oravel Stays Opens ₹3,350-Crore IPO",
+      "title_mr": "OYO ची मूळ कंपनी Oravel Stays चा ३,३५० कोटी रुपयांचा IPO खुला",
+      "excerpt_en": "Oravel Stays, the parent company of OYO, opened its ₹3,350-crore public issue on December 11, with the offer scheduled to close on December 15.",
+      "excerpt_mr": "OYO ची मूळ कंपनी Oravel Stays चा ३,३५० कोटी रुपयांचा प्रारंभिक सार्वजनिक समभाग विक्री प्रस्ताव ११ डिसेंबर रोजी खुला झाला. हा इश्यू १५ डिसेंबरपर्यंत खुला राहणार आहे.",
+      "body_en": "Oravel Stays Limited, the parent company of OYO, opened its ₹3,350-crore initial public offering on December 11, 2026. The issue is scheduled to close on December 15. The price band has been fixed at ₹12 to ₹13 per share, with a lot size of 1,153 shares. At the upper end of the price band, the minimum retail application amount for one lot is ₹14,989.\n\nThe offer comprises a fresh issue, with the net proceeds intended in significant part for repayment or prepayment of borrowings at the company’s Singapore subsidiary, according to offer-related materials. The company also raised funds from anchor investors ahead of the public issue.\n\nIPO dates, price bands and issue details can change through formal updates. Investors should read the prospectus and risk factors before making any decision. This report is for information and is not a recommendation to subscribe.",
+      "body_mr": "OYO ची मूळ कंपनी Oravel Stays Limited चा ३,३५० कोटी रुपयांचा प्रारंभिक सार्वजनिक समभाग विक्री प्रस्ताव (IPO) ११ डिसेंबर २०२६ रोजी खुला झाला. हा इश्यू १५ डिसेंबरपर्यंत खुला राहणार आहे. प्रति शेअर किंमत पट्टा १२ ते १३ रुपये असून एका लॉटमध्ये १,१५३ शेअर्स आहेत. वरच्या किंमत पातळीवर एका लॉटसाठी किरकोळ गुंतवणूकदारांना १४,९८९ रुपये भरावे लागतील.\n\nIPO मधील बहुतांश रक्कम कंपनीच्या सिंगापूरमधील उपकंपनीच्या कर्जाची परतफेड किंवा आगाऊ परतफेड करण्यासाठी वापरण्याचा प्रस्ताव आहे, अशी माहिती ऑफरशी संबंधित दस्तऐवजांत देण्यात आली आहे. सार्वजनिक इश्यूपूर्वी कंपनीने अँकर गुंतवणूकदारांकडूनही निधी उभारला आहे.\n\nIPO च्या तारखा, किंमत पट्टा आणि इश्यू तपशील औपचारिक घोषणांनुसार बदलू शकतात. कोणताही निर्णय घेण्यापूर्वी गुंतवणूकदारांनी प्रॉस्पेक्टस आणि त्यातील जोखीम घटक वाचावेत. ही माहितीपर बातमी असून IPO मध्ये गुंतवणूक करण्याची शिफारस नाही.",
+      "source_url": "https://www.financialexpress.com/market/ipo-news/oravel-stays-ipo-is-oyo-parents-rs-3350-cr-offer-a-subscribe-5-must-know-details/4407123/",
+      "source_name": "Financial Express; IPO offer documents",
+      "author_name": "LOKVARTA Business Desk",
+      "is_breaking": false,
+      "is_featured": false,
+      "source_references": [
+        {
+          "title": "Financial Express – Oravel Stays IPO details",
+          "url": "https://www.financialexpress.com/market/ipo-news/oravel-stays-ipo-is-oyo-parents-rs-3350-cr-offer-a-subscribe-5-must-know-details/4407123/"
+        },
+        {
+          "title": "Oravel Stays IPO issue details",
+          "url": "https://images.moneycontrol.com/static-mcnews/2026/12/20261211092518_Oravel-Stays-111226-geo.pdf"
+        }
+      ],
+      "cover_image_url": "",
+      "cover_image_alt": "OYO हॉटेल इमारतीचे प्रतिनिधिक छायाचित्र; फोटो अधिकार पडताळणी बाकी.",
+      "cover_image_credit": "Photo not embedded; rights-cleared representative image pending.",
+      "cover_image_source_url": "",
+      "cover_image_rights_note": "प्रतिनिधिक फोटोसाठी पुनर्वापर परवानगी आणि परवाना पडताळणी बाकी. परवानगी नसलेले तृतीय-पक्ष फोटो प्रकाशित केलेले नाहीत.",
+      "created_at": "2026-12-11T16:01:00+05:30",
+      "updated_at": "2026-12-11T16:01:00+05:30",
+      "published_at": "2026-12-11T16:01:00+05:30"
     }
   ]
 }
