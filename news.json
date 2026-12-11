@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:39:47+05:30",
+  "updated_at": "2026-12-11T13:36:59+05:30",
   "news": [
     {
       "slug": "maharashtra-534-unauthorised-schools-action-2026",
@@ -1442,14 +1442,17 @@
       "is_featured": false,
       "source_references": [
         "https://www.newindianexpress.com/india/2026/Dec/10/cwc-meets-to-discuss-implications-of-delimitation-bill-passage-future-of-india-bloc",
-        "https://timesofindia.indiatimes.com/india/is-india-bloc-over-rahul-gandhi-sees-new-doors-for-congress-cwc-meet-offers-clues-on-whats-next/articleshow/136624239.cms"
+        "https://timesofindia.indiatimes.com/india/is-india-bloc-over-rahul-gandhi-sees-new-doors-for-congress-cwc-meet-offers-clues-on-whats-next/articleshow/136624239.cms",
+        "https://commons.wikimedia.org/wiki/File:Mallikarjun_Kharge_briefing_the_media_after_presenting_the_Interim_Railway_Budget_2014-15_in_New_Delhi_(cropped).jpg"
       ],
-      "cover_image_alt": "या बातमीसाठी संपादकीय छायाचित्र जोडणे बाकी आहे.",
-      "cover_image_credit": "छायाचित्र अद्याप जोडलेले नाही.",
-      "cover_image_rights_note": "प्रताधिकार आणि पुनर्वापराची परवानगी पडताळल्यानंतर छायाचित्र जोडले जाईल.",
+      "cover_image_alt": "मल्लिकार्जुन खरगे यांचे प्रतिनिधिक छायाचित्र",
+      "cover_image_credit": "Ministry of Railways, Government of India / Press Information Bureau (GODL-India)",
+      "cover_image_rights_note": "Government Open Data License – India (GODL-India). प्रतिनिधिक जुने छायाचित्र; १० डिसेंबर २०२६ च्या CWC बैठकीचे छायाचित्र नाही. श्रेय: Ministry of Railways, Government of India. https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
       "created_at": "2026-12-11T12:39:47+05:30",
-      "updated_at": "2026-12-11T12:39:47+05:30",
-      "published_at": "2026-12-11T12:39:47+05:30"
+      "updated_at": "2026-12-11T13:36:59+05:30",
+      "published_at": "2026-12-11T12:39:47+05:30",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Mallikarjun_Kharge_briefing_the_media_after_presenting_the_Interim_Railway_Budget_2014-15_in_New_Delhi_%28cropped%29.jpg",
+      "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Mallikarjun_Kharge_briefing_the_media_after_presenting_the_Interim_Railway_Budget_2014-15_in_New_Delhi_(cropped).jpg"
     },
     {
       "slug": "west-bengal-paschimbanga-renaming-resolution-2026",
@@ -1469,14 +1472,17 @@
       "is_featured": false,
       "source_references": [
         "https://indianexpress.com/article/cities/kolkata/bengal-assembly-passes-resolution-rename-state-paschimbanga-west-bengal-10999979/",
-        "https://ddindia.co.in/2026/12/bengal-assembly-passes-resolution-to-rename-state-paschimbanga-in-all-languages/"
+        "https://ddindia.co.in/2026/12/bengal-assembly-passes-resolution-to-rename-state-paschimbanga-in-all-languages/",
+        "https://commons.wikimedia.org/wiki/File:West_Bengal_State_Legislative_Assembly_House,_Kolkata.jpg"
       ],
-      "cover_image_alt": "या बातमीसाठी संपादकीय छायाचित्र जोडणे बाकी आहे.",
-      "cover_image_credit": "छायाचित्र अद्याप जोडलेले नाही.",
-      "cover_image_rights_note": "प्रताधिकार आणि पुनर्वापराची परवानगी पडताळल्यानंतर छायाचित्र जोडले जाईल.",
+      "cover_image_alt": "कोलकाता येथील पश्चिम बंगाल विधानसभेची इमारत",
+      "cover_image_credit": "Sujay25 / Wikimedia Commons (CC BY-SA 4.0)",
+      "cover_image_rights_note": "Creative Commons Attribution-ShareAlike 4.0 International. इमारतीचे प्रतिनिधिक छायाचित्र; १० डिसेंबरच्या सभागृहातील प्रत्यक्ष दृश्य नाही. https://creativecommons.org/licenses/by-sa/4.0/",
       "created_at": "2026-12-11T12:39:47+05:30",
-      "updated_at": "2026-12-11T12:39:47+05:30",
-      "published_at": "2026-12-11T12:39:47+05:30"
+      "updated_at": "2026-12-11T13:36:59+05:30",
+      "published_at": "2026-12-11T12:39:47+05:30",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/West_Bengal_State_Legislative_Assembly_House%2C_Kolkata.jpg",
+      "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:West_Bengal_State_Legislative_Assembly_House,_Kolkata.jpg"
     },
     {
       "slug": "supreme-court-revanth-reddy-cash-for-vote-verdict-reserved-2026",
@@ -1496,14 +1502,17 @@
       "is_featured": false,
       "source_references": [
         "https://www.livelaw.in/top-stories/supreme-court-telangana-chief-minister-a-revanth-reddy-plea-for-quashing-2015-cash-for-votes-scam-case-bribe-corruption-legislative-council-elections-561963",
-        "https://www.hindustantimes.com/india-news/courts-not-playground-for-political-battles-sc-tells-rivals-reserves-order-on-revanth-reddy-plea-101796900448902.html"
+        "https://www.hindustantimes.com/india-news/courts-not-playground-for-political-battles-sc-tells-rivals-reserves-order-on-revanth-reddy-plea-101796900448902.html",
+        "https://commons.wikimedia.org/wiki/File:Portrait_of_Telangana_CM_Revanth_Reddy.png"
       ],
-      "cover_image_alt": "या बातमीसाठी संपादकीय छायाचित्र जोडणे बाकी आहे.",
-      "cover_image_credit": "छायाचित्र अद्याप जोडलेले नाही.",
-      "cover_image_rights_note": "प्रताधिकार आणि पुनर्वापराची परवानगी पडताळल्यानंतर छायाचित्र जोडले जाईल.",
+      "cover_image_alt": "तेलंगणाचे मुख्यमंत्री ए. रेवंत रेड्डी यांचे छायाचित्र",
+      "cover_image_credit": "Prime Minister's Office, Government of India (GODL-India)",
+      "cover_image_rights_note": "Government Open Data License – India (GODL-India). हे रेवंत रेड्डी यांचे प्रतिनिधिक पोर्ट्रेट आहे; न्यायालयीन सुनावणीचे छायाचित्र नाही. श्रेय: Prime Minister's Office, Government of India. https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
       "created_at": "2026-12-11T12:39:47+05:30",
-      "updated_at": "2026-12-11T12:39:47+05:30",
-      "published_at": "2026-12-11T12:39:47+05:30"
+      "updated_at": "2026-12-11T13:36:59+05:30",
+      "published_at": "2026-12-11T12:39:47+05:30",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Portrait_of_Telangana_CM_Revanth_Reddy.png",
+      "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Telangana_CM_Revanth_Reddy.png"
     },
     {
       "slug": "supreme-court-cec-appointment-law-hearing-january-2027",
@@ -1523,14 +1532,17 @@
       "is_featured": false,
       "source_references": [
         "https://indianexpress.com/article/legal-news/supreme-court-rejects-plea-recall-september-23-split-verdict-constitutional-validity-of-2023-law-on-cec-ec-appointment-10996816/",
-        "https://www.livelaw.in/top-stories/petitions-challenging-cec-appointment-law-live-updates-from-supreme-court-561612"
+        "https://www.livelaw.in/top-stories/petitions-challenging-cec-appointment-law-live-updates-from-supreme-court-561612",
+        "https://commons.wikimedia.org/wiki/File:Building_of_The_Supreme_Court_of_India.jpg"
       ],
-      "cover_image_alt": "या बातमीसाठी संपादकीय छायाचित्र जोडणे बाकी आहे.",
-      "cover_image_credit": "छायाचित्र अद्याप जोडलेले नाही.",
-      "cover_image_rights_note": "प्रताधिकार आणि पुनर्वापराची परवानगी पडताळल्यानंतर छायाचित्र जोडले जाईल.",
+      "cover_image_alt": "नवी दिल्लीतील भारताच्या सर्वोच्च न्यायालयाची इमारत",
+      "cover_image_credit": "Pinakpani / Wikimedia Commons (CC BY-SA 4.0)",
+      "cover_image_rights_note": "Creative Commons Attribution-ShareAlike 4.0 International. सर्वोच्च न्यायालयाच्या इमारतीचे प्रतिनिधिक छायाचित्र. https://creativecommons.org/licenses/by-sa/4.0/",
       "created_at": "2026-12-11T12:39:47+05:30",
-      "updated_at": "2026-12-11T12:39:47+05:30",
-      "published_at": "2026-12-11T12:39:47+05:30"
+      "updated_at": "2026-12-11T13:36:59+05:30",
+      "published_at": "2026-12-11T12:39:47+05:30",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Building_of_The_Supreme_Court_of_India.jpg",
+      "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Building_of_The_Supreme_Court_of_India.jpg"
     },
     {
       "slug": "132nd-amendment-bill-14-state-ratification-threshold-2026",
@@ -1550,14 +1562,17 @@
       "is_featured": false,
       "source_references": [
         "https://www.newindianexpress.com/india/2026/Dec/10/14-states-ratify-delimitation-bill-paving-way-for-womens-quota-presidents-assent-likely-by-dec-16",
-        "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+        "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+        "https://commons.wikimedia.org/wiki/File:Parliament_House,New_Delhi.jpg"
       ],
-      "cover_image_alt": "या बातमीसाठी संपादकीय छायाचित्र जोडणे बाकी आहे.",
-      "cover_image_credit": "छायाचित्र अद्याप जोडलेले नाही.",
-      "cover_image_rights_note": "प्रताधिकार आणि पुनर्वापराची परवानगी पडताळल्यानंतर छायाचित्र जोडले जाईल.",
+      "cover_image_alt": "नवी दिल्लीतील संसद भवनाचे प्रतिनिधिक छायाचित्र",
+      "cover_image_credit": "Richavs / Wikimedia Commons (CC BY-SA 3.0)",
+      "cover_image_rights_note": "Creative Commons Attribution-ShareAlike 3.0 Unported. जुने संसद भवनाचे प्रतिनिधिक छायाचित्र; १३२व्या दुरुस्तीवरील विशिष्ट अधिवेशनाचे दृश्य नाही. https://creativecommons.org/licenses/by-sa/3.0/",
       "created_at": "2026-12-11T12:39:47+05:30",
-      "updated_at": "2026-12-11T12:39:47+05:30",
-      "published_at": "2026-12-11T12:39:47+05:30"
+      "updated_at": "2026-12-11T13:36:59+05:30",
+      "published_at": "2026-12-11T12:39:47+05:30",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Parliament_House%2CNew_Delhi.jpg",
+      "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Parliament_House,New_Delhi.jpg"
     },
     {
       "slug": "delhi-assembly-special-session-132nd-amendment-december-2026",
@@ -1576,14 +1591,17 @@
       "is_breaking": false,
       "is_featured": false,
       "source_references": [
-        "https://timesofindia.indiatimes.com/city/delhi/delhi-may-ratify-132-constitution-amendment-bill-on-dec-11/articleshow/136538751.cms"
+        "https://timesofindia.indiatimes.com/city/delhi/delhi-may-ratify-132-constitution-amendment-bill-on-dec-11/articleshow/136538751.cms",
+        "https://commons.wikimedia.org/wiki/File:Delhi_Vidhan_Sabha.jpg"
       ],
-      "cover_image_alt": "या बातमीसाठी संपादकीय छायाचित्र जोडणे बाकी आहे.",
-      "cover_image_credit": "छायाचित्र अद्याप जोडलेले नाही.",
-      "cover_image_rights_note": "प्रताधिकार आणि पुनर्वापराची परवानगी पडताळल्यानंतर छायाचित्र जोडले जाईल.",
+      "cover_image_alt": "दिल्ली विधानसभेच्या जुन्या सचिवालयातील विधानभवनाची इमारत",
+      "cover_image_credit": "Ramesh Lalwani / Wikimedia Commons (CC BY 2.0)",
+      "cover_image_rights_note": "Creative Commons Attribution 2.0 Generic. दिल्ली विधानसभेच्या इमारतीचे प्रतिनिधिक छायाचित्र; ११ डिसेंबर २०२६ च्या विशेष अधिवेशनाचे प्रत्यक्ष दृश्य नाही. https://creativecommons.org/licenses/by/2.0/",
       "created_at": "2026-12-11T12:39:47+05:30",
-      "updated_at": "2026-12-11T12:39:47+05:30",
-      "published_at": "2026-12-11T12:39:47+05:30"
+      "updated_at": "2026-12-11T13:36:59+05:30",
+      "published_at": "2026-12-11T12:39:47+05:30",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Delhi_Vidhan_Sabha.jpg",
+      "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Delhi_Vidhan_Sabha.jpg"
     },
     {
       "slug": "pil-direct-election-pm-chief-ministers-single-transferable-vote-2026",
@@ -1601,13 +1619,17 @@
       "author_name": "Lokvarta Desk",
       "is_breaking": false,
       "is_featured": false,
-      "source_references": [],
-      "cover_image_alt": "या बातमीसाठी संपादकीय छायाचित्र जोडणे बाकी आहे.",
-      "cover_image_credit": "छायाचित्र अद्याप जोडलेले नाही.",
-      "cover_image_rights_note": "प्रताधिकार आणि पुनर्वापराची परवानगी पडताळल्यानंतर छायाचित्र जोडले जाईल.",
+      "source_references": [
+        "https://commons.wikimedia.org/wiki/File:Inside_the_Supreme_Court_of_India._01.jpg"
+      ],
+      "cover_image_alt": "नवी दिल्लीतील सर्वोच्च न्यायालयाच्या परिसराचे आतील दृश्य",
+      "cover_image_credit": "Pinakpani / Wikimedia Commons (CC BY-SA 4.0)",
+      "cover_image_rights_note": "Creative Commons Attribution-ShareAlike 4.0 International. सर्वोच्च न्यायालयाच्या परिसराचे प्रतिनिधिक छायाचित्र; याचिकेच्या सुनावणीचे दृश्य नाही. https://creativecommons.org/licenses/by-sa/4.0/",
       "created_at": "2026-12-11T12:39:47+05:30",
-      "updated_at": "2026-12-11T12:39:47+05:30",
-      "published_at": "2026-12-11T12:39:47+05:30"
+      "updated_at": "2026-12-11T13:36:59+05:30",
+      "published_at": "2026-12-11T12:39:47+05:30",
+      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Inside_the_Supreme_Court_of_India._01.jpg",
+      "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Inside_the_Supreme_Court_of_India._01.jpg"
     }
   ]
 }
