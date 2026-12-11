@@ -12,18 +12,18 @@ for n in data.get("news", []):
     image = n.get("cover_image_url") or (base + "/favicon.svg")
     url = f"{base}/news/{slug}/"
     tags = (
-        f'<meta property="og:type" content="article">\\n'
-        f'<meta property="og:site_name" content="LOKVARTA">\\n'
-        f'<meta property="og:title" content="{html.escape(title, quote=True)}">\\n'
-        f'<meta property="og:description" content="{html.escape(desc, quote=True)}">\\n'
-        f'<meta property="og:image" content="{html.escape(image, quote=True)}">\\n'
-        f'<meta property="og:image:secure_url" content="{html.escape(image, quote=True)}">\\n'
-        f'<meta property="og:image:alt" content="{html.escape(n.get("cover_image_alt") or title, quote=True)}">\\n'
-        f'<meta property="og:url" content="{url}">\\n'
-        f'<meta name="twitter:card" content="summary_large_image">\\n'
-        f'<meta name="twitter:title" content="{html.escape(title, quote=True)}">\\n'
-        f'<meta name="twitter:description" content="{html.escape(desc, quote=True)}">\\n'
-        f'<meta name="twitter:image" content="{html.escape(image, quote=True)}">\\n'
+        f'<meta property="og:type" content="article">\n'
+        f'<meta property="og:site_name" content="LOKVARTA">\n'
+        f'<meta property="og:title" content="{html.escape(title, quote=True)}">\n'
+        f'<meta property="og:description" content="{html.escape(desc, quote=True)}">\n'
+        f'<meta property="og:image" content="{html.escape(image, quote=True)}">\n'
+        f'<meta property="og:image:secure_url" content="{html.escape(image, quote=True)}">\n'
+        f'<meta property="og:image:alt" content="{html.escape(n.get("cover_image_alt") or title, quote=True)}">\n'
+        f'<meta property="og:url" content="{url}">\n'
+        f'<meta name="twitter:card" content="summary_large_image">\n'
+        f'<meta name="twitter:title" content="{html.escape(title, quote=True)}">\n'
+        f'<meta name="twitter:description" content="{html.escape(desc, quote=True)}">\n'
+        f'<meta name="twitter:image" content="{html.escape(image, quote=True)}">\n'
         f'<link rel="canonical" href="{url}">'
     )
     page = template.replace('<meta name="description" content="LokVarta - Marathi and English news">', tags)
