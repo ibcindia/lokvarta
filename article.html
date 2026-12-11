@@ -21,7 +21,7 @@ function renderArticle(){
  const excerpt=useEn?(n.excerpt_en||n.excerpt_mr):(n.excerpt_mr||n.excerpt_en);
  const body=useEn?(n.body_en||n.body_mr):(n.body_mr||n.body_en);
  const cat=(cats[n.category_slug]||{mr:n.category_slug,en:n.category_slug})[currentLang];
- const date=new Date(n.published_at||n.created_at).toLocaleString(useEn?'en-IN':'mr-IN');
+ const date=new Date(n.published_at||n.created_at).toLocaleString(useEn?'en-IN':'mr-IN',{year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
  document.documentElement.lang=currentLang;
  document.getElementById('backLink').textContent=useEn?'← Home':'← मुख्यपृष्ठ';
  document.title=title+' | LOKVARTA';
