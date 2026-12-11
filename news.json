@@ -1906,9 +1906,9 @@
         "https://www.hindustantimes.com/entertainment/bollywood/sanjay-leela-bhansali-compares-love-war-trio-ranbir-kapoor-alia-bhatt-and-vicky-kaushal-to-raj-kapoor-dilip-kumar-and-nargis-101796894198025.html",
         "https://www.hindustantimes.com/entertainment/bollywood/ht-exclusive-love-war-trailer-to-release-on-december-10-ranbir-kapoor-alia-bhatt-and-vicky-kaushal-to-attend-trailer-launch-in-mumbai-101796727544577-amp.html"
       ],
-      "cover_image_alt": "‘लव्ह अँड वॉर’च्या अधिकृत ट्रेलरमधील दृश्य",
-      "cover_image_credit": "Official trailer source; image reuse rights not confirmed",
-      "cover_image_rights_note": "बातमीमध्ये स्वतंत्र पोस्टर किंवा फोटो एम्बेड केलेला नाही. अधिकृत ट्रेलरची लिंक स्रोत म्हणून दिली आहे; स्थिर प्रतिमेचा पुनर्वापर अधिकार तपासणे आवश्यक आहे.",
+      "cover_image_alt": "‘लव्ह अँड वॉर’ चित्रपटातील रणबीर कपूर आणि आलिया भट्ट यांचे प्रमोशनल पोस्टर",
+      "cover_image_credit": "Hungama Express",
+      "cover_image_rights_note": "प्रकाशित बातमीतील चित्रपटाचे प्रमोशनल दृश्य. मूळ प्रकाशकाचे श्रेय व स्रोत दिले आहेत; व्यावसायिक वापरासाठी स्वतंत्र परवानगी/अटी तपासाव्यात.",
       "status": "published",
       "language": "mr",
       "category_slug": "entertainment",
@@ -1916,8 +1916,10 @@
       "is_breaking": false,
       "is_featured": false,
       "created_at": "2026-12-11T21:37:12+05:30",
-      "updated_at": "2026-12-11T21:37:12+05:30",
-      "published_at": "2026-12-11T21:37:12+05:30"
+      "updated_at": "2026-12-11T22:10:00+05:30",
+      "published_at": "2026-12-11T21:37:12+05:30",
+      "cover_image_url": "https://www.hungamaexpress.com/assets/uploads/updates/2026-04-17/44997_6902537_love_updates.jpg",
+      "cover_image_source_url": "https://www.hungamaexpress.com/news/44997-love-war-release-date-ranbir-alia-vickys-film-to-hit-theatres-on-jan-21-2027"
     },
     {
       "slug": "vrushakarma-box-office-day-six-naga-chaitanya-december-2026",
@@ -1933,9 +1935,9 @@
         "https://indianexpress.com/article/entertainment/telugu/vrushakarma-box-office-collection-day-6-naga-chaitanya-10999382/",
         "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vrushakarma-box-office-collection-day-6-vs-alias-rukmini-naga-chaitanya-film-earns-rs-2-65-cr-india-net-reaches-rs-37-75-cr-worldwide-gross-crosses-rs-55-cr-nithiin-starrer-collects-rs-1-12-cr/articleshow/136607853.cms"
       ],
-      "cover_image_alt": "नागा चैतन्य अभिनित ‘वृषकर्मा’ चित्रपटातील कलाकार",
-      "cover_image_credit": "Image rights not verified; no image embedded",
-      "cover_image_rights_note": "बातमीमध्ये फोटो जोडलेला नाही. चित्रपटाचा अधिकृत पोस्टर/प्रमोशनल फोटो किंवा परवानाधारक छायाचित्र मिळाल्यावर जोडला जाईल.",
+      "cover_image_alt": "नागा चैतन्य अभिनित ‘वृषकर्मा’ चित्रपटाचे प्रमोशनल पोस्टर",
+      "cover_image_credit": "IMDb / film promotional artwork",
+      "cover_image_rights_note": "चित्रपटाचे प्रमोशनल पोस्टर; स्रोत नोंदवला आहे. पोस्टरचे पुनर्वापर अधिकार स्वतंत्रपणे तपासावेत.",
       "status": "published",
       "language": "mr",
       "category_slug": "entertainment",
@@ -1943,8 +1945,10 @@
       "is_breaking": false,
       "is_featured": false,
       "created_at": "2026-12-11T21:37:12+05:30",
-      "updated_at": "2026-12-11T21:37:12+05:30",
-      "published_at": "2026-12-11T21:37:12+05:30"
+      "updated_at": "2026-12-11T22:10:00+05:30",
+      "published_at": "2026-12-11T21:37:12+05:30",
+      "cover_image_url": "https://m.media-amazon.com/images/M/MV5BOTM0NTg2YjEtN2I3My00YTQzLWI5MzMtMTcxOWExOTVlYmY2XkEyXkFqcGc%40._V1_.jpg",
+      "cover_image_source_url": "https://www.imdb.com/title/tt15427952/"
     },
     {
       "slug": "avengers-doomsday-india-advance-booking-crosses-167-crore-december-2026",
@@ -1960,9 +1964,9 @@
         "https://www.indiatoday.in/amp/movies/story/avengers-doomsday-advance-booking-crosses-rs-167-crore-beats-dhurandhar-2-record-3059126-2026-12-11",
         "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Overall_Advance_Booking_Report"
       ],
-      "cover_image_alt": "मार्व्हलच्या अ‍ॅव्हेंजर्स: डूम्सडे चित्रपटाचे अधिकृत प्रमोशनल पोस्टर",
-      "cover_image_credit": "No image embedded; official promotional artwork rights not verified",
-      "cover_image_rights_note": "फोटो जोडलेला नाही. अधिकृत पोस्टरचा पुनर्वापर अधिकार निश्चित झाल्यावरच जोडला जाईल.",
+      "cover_image_alt": "Marvel Studios च्या ‘Avengers: Doomsday’ चित्रपटाचे अधिकृत प्रमोशनल पोस्टर",
+      "cover_image_credit": "Marvel Studios promotional artwork; via Get Your Comic On",
+      "cover_image_rights_note": "चित्रपटाचे प्रमोशनल आर्टवर्क; बातमीच्या संदर्भासाठी श्रेय व स्रोत नोंदवले आहेत. पुनर्वापर अधिकार स्वतंत्रपणे तपासावेत.",
       "status": "published",
       "language": "mr",
       "category_slug": "entertainment",
@@ -1970,8 +1974,10 @@
       "is_breaking": false,
       "is_featured": false,
       "created_at": "2026-12-11T21:41:48+05:30",
-      "updated_at": "2026-12-11T21:41:48+05:30",
-      "published_at": "2026-12-11T21:41:48+05:30"
+      "updated_at": "2026-12-11T22:10:00+05:30",
+      "published_at": "2026-12-11T21:41:48+05:30",
+      "cover_image_url": "https://pbs.twimg.com/media/G82-jTzWAAAApWJ?format=jpg&name=large",
+      "cover_image_source_url": "https://getyourcomicon.co.uk/blog/2025/12/23/marvel-studios-debuts-new-poster-artwork-for-avengers-doomsday/"
     },
     {
       "slug": "gauri-khan-torii-restaurant-fda-licence-bombay-high-court-december-2026",
@@ -1988,9 +1994,9 @@
         "https://www.business-standard.com/india-news/gauri-khan-s-torii-moves-bombay-hc-against-fda-s-suspension-notice-126121100649_1.html",
         "https://www.newindianexpress.com/states/maharashtra/2026/Dec/11/fda-acts-on-facts-doesnt-look-at-name-mundhe-on-action-against-gauri-khans-restaurant-torii"
       ],
-      "cover_image_alt": "मुंबईतील गौरी खान यांच्याशी संबंधित टोरी रेस्टॉरंट",
-      "cover_image_credit": "No image embedded; restaurant photo rights not verified",
-      "cover_image_rights_note": "रेस्टॉरंटचा फोटो जोडलेला नाही. अधिकृत किंवा परवानाधारक फोटो उपलब्ध झाल्यावरच जोडला जाईल.",
+      "cover_image_alt": "मुंबईतील टोरी (Torii) रेस्टॉरंटच्या आतील सजावटीचे छायाचित्र",
+      "cover_image_credit": "The Hindu",
+      "cover_image_rights_note": "The Hindu मधील रेस्टॉरंटचे छायाचित्र; बातमीच्या विषयाशी संबंधित. मूळ प्रकाशकाचे श्रेय व स्रोत दिले आहेत; पुनर्वापराच्या अटी तपासाव्यात.",
       "status": "published",
       "language": "mr",
       "category_slug": "entertainment",
@@ -1998,8 +2004,10 @@
       "is_breaking": false,
       "is_featured": false,
       "created_at": "2026-12-11T21:41:48+05:30",
-      "updated_at": "2026-12-11T21:41:48+05:30",
-      "published_at": "2026-12-11T21:41:48+05:30"
+      "updated_at": "2026-12-11T22:10:00+05:30",
+      "published_at": "2026-12-11T21:41:48+05:30",
+      "cover_image_url": "https://th-i.thgim.com/public/life-and-style/ypzccx/article67947990.ece/alternates/LANDSCAPE_1200/Final%20Torii%20Interiors%20-%201.jpeg",
+      "cover_image_source_url": "https://www.thehindu.com/food/dining/inside-gauri-khans-recently-opened-asian-diner-torii/article67947952.ece"
     },
     {
       "slug": "anupamaa-rupali-ganguly-gen-z-viral-scene-improvisation-december-2026",
@@ -2015,9 +2023,9 @@
         "https://www.indiatoday.in/entertainment/television/story/rupali-ganguly-improvised-anupamaa-viral-gen-z-dialogues-rajan-shahi-3058503-2026-12-10",
         "https://indianexpress.com/article/entertainment/television/anupamaa-rupali-ganguly-improvised-viral-gen-z-scene-producer-rajan-shahi-11000831/"
       ],
-      "cover_image_alt": "‘अनुपमा’ मालिकेतील रुपाली गांगुली",
-      "cover_image_credit": "No image embedded; broadcast still rights not verified",
-      "cover_image_rights_note": "मालिकेतील स्थिरचित्र जोडलेले नाही. अधिकृत प्रसारकाकडून वापरयोग्य प्रतिमा मिळाल्यावर जोडली जाईल.",
+      "cover_image_alt": "‘अनुपमा’ मालिकेतील रुपाली गांगुली यांचे छायाचित्र",
+      "cover_image_credit": "India Forums",
+      "cover_image_rights_note": "मालिकेतील कलाकाराचे संपादकीय छायाचित्र; स्रोत व श्रेय दिले आहे. फोटोचा पुनर्वापर अधिकार स्वतंत्रपणे तपासावेत.",
       "status": "published",
       "language": "mr",
       "category_slug": "entertainment",
@@ -2025,8 +2033,10 @@
       "is_breaking": false,
       "is_featured": false,
       "created_at": "2026-12-11T21:41:48+05:30",
-      "updated_at": "2026-12-11T21:41:48+05:30",
-      "published_at": "2026-12-11T21:41:48+05:30"
+      "updated_at": "2026-12-11T22:10:00+05:30",
+      "published_at": "2026-12-11T21:41:48+05:30",
+      "cover_image_url": "https://img.indiaforums.com/media/800x0/65/9643-anupamaa.webp",
+      "cover_image_source_url": "https://www.indiaforums.com/article/trp-toppers-yrkkh-dips-krushal-ahujas-bindi-fails-to-impress-bb19-shines-despite-massive-ott-viewers_228596"
     },
     {
       "slug": "ganesh-acharya-biopic-dust-to-stardust-releases-december-11-2026",
@@ -2042,9 +2052,9 @@
         "https://www.youtube.com/watch?v=YVC438FwrfU",
         "https://in.bookmyshow.com/movies/mumbai/ganesh-dust-to-stardust/ET00521927?fbrefresh=1"
       ],
-      "cover_image_alt": "‘गणेश: डस्ट टू स्टारडस्ट’ चित्रपटाचे अधिकृत पोस्टर",
-      "cover_image_credit": "Zee Music Company official trailer; poster reuse rights not confirmed",
-      "cover_image_rights_note": "फोटो एम्बेड केलेला नाही. अधिकृत ट्रेलरचा संदर्भ दिला आहे; पोस्टरचा पुनर्वापर अधिकार स्वतंत्रपणे तपासणे आवश्यक आहे.",
+      "cover_image_alt": "‘गणेश: डस्ट टू स्टारडस्ट’ चित्रपटाचे प्रमोशनल पोस्टर",
+      "cover_image_credit": "IANS",
+      "cover_image_rights_note": "IANS वॉटरमार्क असलेले प्रमोशनल पोस्टर; IANS चे श्रेय व स्रोत नोंदवले आहेत. पुनर्वापराच्या अटी तपासाव्यात.",
       "status": "published",
       "language": "mr",
       "category_slug": "entertainment",
@@ -2052,8 +2062,10 @@
       "is_breaking": false,
       "is_featured": false,
       "created_at": "2026-12-11T21:41:48+05:30",
-      "updated_at": "2026-12-11T21:41:48+05:30",
-      "published_at": "2026-12-11T21:41:48+05:30"
+      "updated_at": "2026-12-11T22:10:00+05:30",
+      "published_at": "2026-12-11T21:41:48+05:30",
+      "cover_image_url": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/202609143941667.jpeg",
+      "cover_image_source_url": "https://ianslive.in/ganesh-acharya-announces-new-movie-ganesh-dust-to-stardust-on-ganesh-chaturthi-have-made-it-with-a-lot-of-heart--20260914151335"
     },
     {
       "slug": "tantara-korean-drama-netflix-december-11-song-hye-kyo-gong-yoo",
@@ -2069,9 +2081,9 @@
         "https://about.netflix.com/en/news/tantara-teaser-trailer",
         "https://about.netflix.com/en/news/tantara-date-announcement"
       ],
-      "cover_image_alt": "नेटफ्लिक्सच्या ‘तंतारा’ मालिकेचे अधिकृत टीझर पोस्टर",
-      "cover_image_credit": "Netflix official promotional material; reuse rights not confirmed",
-      "cover_image_rights_note": "फोटो एम्बेड केलेला नाही. नेटफ्लिक्सच्या अधिकृत पोस्टर/टीझरचा संदर्भ दिला आहे; प्रतिमेचा पुनर्वापर अधिकार तपासणे आवश्यक आहे.",
+      "cover_image_alt": "नेटफ्लिक्सच्या ‘तंतारा’ मालिकेतील प्रमुख कलाकार सॉन्ग हाय-क्यो आणि गोंग यू यांचे प्रमोशनल छायाचित्र",
+      "cover_image_credit": "What's on Netflix",
+      "cover_image_rights_note": "मालिकेच्या कलाकारांचे प्रमोशनल छायाचित्र; स्रोत व श्रेय दिले आहे. अधिकृत Netflix प्रेस किटमधील प्रतिमा उपलब्ध झाल्यास ती प्राधान्याने वापरावी; पुनर्वापराच्या अटी तपासाव्यात.",
       "status": "published",
       "language": "mr",
       "category_slug": "entertainment",
@@ -2079,8 +2091,10 @@
       "is_breaking": false,
       "is_featured": false,
       "created_at": "2026-12-11T21:41:48+05:30",
-      "updated_at": "2026-12-11T21:41:48+05:30",
-      "published_at": "2026-12-11T21:41:48+05:30"
+      "updated_at": "2026-12-11T22:10:00+05:30",
+      "published_at": "2026-12-11T21:41:48+05:30",
+      "cover_image_url": "https://www.whats-on-netflix.com/wp-content/uploads/2024/12/show-business-wt-netflix-k-drama-preview.jpg",
+      "cover_image_source_url": "https://www.whats-on-netflix.com/news/k-dramas/show-business-wt-netflix-period-k-drama-everything-we-know-so-far-02-2025/"
     },
     {
       "slug": "model-colony-marathi-web-series-zee5-premiere-december-11-2026",
@@ -2096,9 +2110,9 @@
         "https://www.zee5.com/global/web-series/details/model-colony/0-6-4z51116931",
         "https://www.zee5.com/global/web-series/details/model-colony/0-6-4z51116931/neighbours-by-chance/0-1-6z51116933"
       ],
-      "cover_image_alt": "झी5 वरील मराठी वेबमालिका ‘मॉडेल कॉलनी’चे अधिकृत पोस्टर",
-      "cover_image_credit": "ZEE5 official series artwork; reuse rights not confirmed",
-      "cover_image_rights_note": "फोटो एम्बेड केलेला नाही. अधिकृत पोस्टरचा पुनर्वापर अधिकार निश्चित झाल्यावर जोडला जाईल.",
+      "cover_image_alt": "झी5 वरील मराठी वेबमालिका ‘मॉडेल कॉलनी’चे अधिकृत कव्हर आर्टवर्क",
+      "cover_image_credit": "ZEE5 official series artwork",
+      "cover_image_rights_note": "ZEE5 च्या अधिकृत मालिकापानावरील कव्हर आर्टवर्क; अधिकृत स्रोत नोंदवला आहे. तृतीय-पक्ष वेबसाइटवरील पुनर्वापरासाठी ZEE5 च्या अटी तपासाव्यात.",
       "status": "published",
       "language": "mr",
       "category_slug": "entertainment",
@@ -2106,8 +2120,10 @@
       "is_breaking": false,
       "is_featured": false,
       "created_at": "2026-12-11T21:41:48+05:30",
-      "updated_at": "2026-12-11T21:41:48+05:30",
-      "published_at": "2026-12-11T21:41:48+05:30"
+      "updated_at": "2026-12-11T22:10:00+05:30",
+      "published_at": "2026-12-11T21:41:48+05:30",
+      "cover_image_url": "https://akamaividz2.zee5.com/image/upload/w_2049%2Ch_822%2Cc_scale%2Cf_avif%2Cq_auto%3Aeco/resources/0-6-4z51116931/cover/1920x1080listf97c44805fae4e7cbe11602637a3f6b0b2881c45a79d4cdab5fa62b08dc1ef68.jpg",
+      "cover_image_source_url": "https://www.zee5.com/web-series/details/model-colony/0-6-4z51116931"
     }
   ]
 }
