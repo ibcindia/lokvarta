@@ -37,7 +37,7 @@ function renderArticle(){
 (async()=>{
  const slug=new URLSearchParams(location.search).get('slug') || location.pathname.split('/').filter(Boolean).pop();
  if(!slug){document.getElementById('article').innerHTML='<div class="error">News article not found.</div>';return}
- try{const response=await fetch('./news.json?updated='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('News file could not be loaded');const payload=await response.json();const n=(payload.news||[]).find(item=>item.slug===slug&&item.status==='published');
+ try{const newsJsonPath=location.pathname.startsWith('/news/')?'/news.json':'./news.json';const response=await fetch(newsJsonPath+'?updated='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('News file could not be loaded');const payload=await response.json();const n=(payload.news||[]).find(item=>item.slug===slug&&item.status==='published');
  if(!n){document.getElementById('article').innerHTML='<div class="error"><h2>This news article is currently unavailable.</h2><a href="/">Return to homepage</a></div>';return}
  newsItem=n;renderArticle();
  }catch(error){console.error(error);document.getElementById('article').innerHTML='<div class="error"><h2>News could not be loaded.</h2><a href="/">Return to homepage</a></div>'}
