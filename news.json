@@ -2815,8 +2815,13 @@
         "https://indianexpress.com/section/cities/education/"
       ],
       "created_at": "2026-12-11T22:30:12+05:30",
-      "updated_at": "2026-12-11T22:30:12+05:30",
-      "published_at": "2026-12-11T22:30:12+05:30"
+      "updated_at": "2026-12-11T23:45:00+05:30",
+      "published_at": "2026-12-11T22:30:12+05:30",
+      "cover_image_url": "https://raw.githubusercontent.com/ibcindia/lokvarta/main/images/India%20Remains%20New%20Zealand%E2%80%99s%20Second-Largest%20Source%20of%20International%20Students%20as%20Enrolments%20Rise%209%25.png",
+      "cover_image_alt": "न्यूझीलंडमध्ये शिक्षणासाठी गेलेल्या भारतीय आंतरराष्ट्रीय विद्यार्थ्यांचे प्रतिनिधिक छायाचित्र",
+      "cover_image_credit": "LOKVARTA / संपादकीय विभागाने उपलब्ध करून दिलेले छायाचित्र",
+      "cover_image_source_url": "https://github.com/ibcindia/lokvarta/blob/main/images/India%20Remains%20New%20Zealand%E2%80%99s%20Second-Largest%20Source%20of%20International%20Students%20as%20Enrolments%20Rise%209%25.png",
+      "cover_image_rights_note": "LOKVARTA च्या images फोल्डरमधील संपादकीय विभागाने दिलेली प्रत. मूळ छायाचित्राच्या वापराचे अधिकार संपादकीय विभागाने सुनिश्चित करावेत."
     },
     {
       "slug": "ugc-net-december-2026-category-correction-window",
