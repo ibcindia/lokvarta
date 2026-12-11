@@ -1,0 +1,38 @@
+name: Generate social preview pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'news.json'
+      - 'article.html'
+      - 'scripts/generate_social_pages.py'
+      - '.github/workflows/social-preview-pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: social-preview-pages
+  cancel-in-progress: true
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Generate static article pages with Open Graph metadata
+        run: python scripts/generate_social_pages.py
+      - name: Commit generated pages
+        run: |
+          if [[ -n "$(git status --porcelain news/)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add news/
+            git commit -m "Generate article social preview pages"
+            git push
+          else
+            echo "No generated page changes."
+          fi
