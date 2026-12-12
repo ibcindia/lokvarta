@@ -3550,14 +3550,14 @@
         "https://www.youtube.com/watch?v=kRdvvYHetSc",
         "https://www.maharashtra.gov.in/"
       ],
-      "cover_image_alt": "परीक्षा केंद्रातील विद्यार्थी उत्तरपत्रिका लिहिताना — प्रतिनिधिक छायाचित्र",
-      "cover_image_credit": "Esthee2010 / Wikimedia Commons (CC BY-SA 4.0)",
-      "cover_image_rights_note": "प्रश्नपत्रिका फुटीच्या प्रकरणाचे प्रत्यक्ष छायाचित्र नाही; परीक्षेचे प्रतिनिधिक छायाचित्र. CC BY-SA 4.0 परवान्यानुसार श्रेय दिले आहे.",
+      "cover_image_alt": "महाराष्ट्रातील स्पर्धा परीक्षा पेपरफुटीविरोधातील प्रस्तावित कठोर कायद्याबाबतचे प्रातिनिधिक छायाचित्र",
+      "cover_image_credit": "OnlyEducation.in (user-supplied image URL)",
+      "cover_image_rights_note": "वापरकर्त्याने दिलेली OnlyEducation image URL. प्रकाशनासाठी प्रतिमेच्या वापराची परवानगी/परवाना स्वतंत्रपणे पडताळलेला नाही.",
       "created_at": "2026-12-12T14:41:14+05:30",
-      "updated_at": "2026-12-12T14:41:14+05:30",
+      "updated_at": "2026-12-12T18:30:00+05:30",
       "published_at": "2026-12-12T14:41:14+05:30",
-      "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Students_in_classroom.jpg/1280px-Students_in_classroom.jpg",
-      "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Students_in_classroom.jpg"
+      "cover_image_url": "https://www.onlyeducation.in/_next/image?url=https%3A%2F%2Fonly-education-strapi-media.s3.ap-south-1.amazonaws.com%2FMH_PAPER_Leak_60kb_105b1db034.jpeg&w=1920&q=75",
+      "cover_image_source_url": "https://www.onlyeducation.in/news/maharashtra-assembly-passes-paper-leak-bill-10-year-jail-10-crore-fine-proposed-council-approval-pending"
     },
     {
       "slug": "india-niti-aayog-quantum-risk-framework-rbi-sebi-trai-2026",
