@@ -19,7 +19,7 @@ main{padding:32px 0 70px}.section{margin:0 0 46px;scroll-margin-top:100px}.secti
 .metals{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.metal{background:#fff;border:1px solid var(--line);padding:18px}.metal small{font:700 9px Manrope;color:#8a713e;letter-spacing:.1em}.metal strong{display:block;font:800 22px Manrope;color:#20344d;margin:10px 0 5px}.metal span{font-size:11px;color:var(--muted)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.list{margin:0;padding-left:18px;color:#586a7f;font-size:12px;line-height:1.9}.deep{background:linear-gradient(135deg,#111e31,#1b2d45);color:#fff;padding:28px;border:1px solid rgba(201,164,92,.4)}.deep h2{color:#f2dfb8}.deep p{color:#c4cfdd}.deep .eyebrow{color:#dfbd78}.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.metric{border:1px solid rgba(255,255,255,.16);padding:13px}.metric b{display:block;color:#f0d79f;font:700 12px Manrope}.metric span{display:block;color:#bac7d6;font-size:10px;margin-top:5px}
 .company-template{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.template-item{background:#fff;border:1px solid var(--line);padding:16px}.template-item b{font:700 12px Manrope;color:#243a54;display:block;margin-bottom:6px}.template-item span{font-size:11px;color:var(--muted);line-height:1.6}
-.notice{background:#fff8e9;border-left:3px solid var(--gold);padding:14px 16px;color:#705b35;font-size:11px;line-height:1.7;margin-top:16px}
+.free-banner{background:#eef6f2;border:1px solid #c9dfd3;border-left:4px solid #31835c;padding:16px 18px;margin:0 0 28px;color:#294c3a;font-size:12px;line-height:1.7}.free-banner b{color:#1d6543}.notice{background:#fff8e9;border-left:3px solid var(--gold);padding:14px 16px;color:#705b35;font-size:11px;line-height:1.7;margin-top:16px}
 footer{background:#0e1929;color:#aebaca;padding:27px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot strong{color:#e6cb94;font:800 18px Manrope;letter-spacing:.12em}.foot small{font-size:10px}
 @media(max-width:900px){.nav{gap:10px}.grid{grid-template-columns:repeat(2,1fr)}.metals{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.head{padding:13px 0;align-items:flex-start;flex-direction:column}.nav{gap:8px 14px}.back{display:none}.hero{padding:43px 0}.hero:after{right:-15%;font-size:270px}.grid,.two,.company-template{grid-template-columns:1fr}.metric-grid{grid-template-columns:repeat(2,1fr)}.market-table{min-width:650px}.table-wrap{overflow-x:auto}.section-head{align-items:flex-start;flex-direction:column}.foot{align-items:flex-start;flex-direction:column}}
@@ -38,8 +38,8 @@ footer{background:#0e1929;color:#aebaca;padding:27px 0}.foot{display:flex;justif
 <p>Global market coverage, precious-metals tracking, IPO intelligence, fund and ETF insights, and evidence-led research on listed companies — including a dedicated five-financial-year deep dive into one Indian listed company at a time.</p>
 <div class="chips"><span class="chip">GLOBAL EXCHANGES</span><span class="chip">GOLD &amp; SILVER</span><span class="chip">IPO WATCH</span><span class="chip">COMPANY DEEP DIVE</span></div>
 </div></section>
-<main class="wrap">
-<section class="section" id="global-markets"><div class="section-head"><div><div class="kicker">01 / International coverage</div><h2>Global Stock Markets</h2></div><span class="status">Market data feed to be connected</span></div>
+<main class="wrap">\n<div class="free-banner"><b>FREE RESEARCH MODE — ACTIVE</b><br>Using publicly available official disclosures, company filings, annual reports and permitted reference data. Market prices are not represented as live. Each data item must carry its source, timestamp and Live / Delayed / End-of-Day / Indicative label. No paid market-data API is connected.</div>
+<section class="section" id="global-markets"><div class="section-head"><div><div class="kicker">01 / International coverage</div><h2>Global Stock Markets</h2></div><span class="status">Free mode · EOD / delayed only</span></div>
 <p class="section-intro">Coverage across major exchanges and benchmark indices. Each quote must display currency, exchange, market session, timestamp and whether the data is real-time or delayed.</p>
 <div class="table-wrap"><table class="market-table"><thead><tr><th>REGION</th><th>EXCHANGE / MARKET</th><th>BENCHMARKS TO TRACK</th><th>QUOTE STATUS</th></tr></thead><tbody>
 <tr><td>India</td><td>NSE / BSE</td><td>NIFTY 50, SENSEX, NIFTY Bank, sector indices</td><td class="pending">Feed pending</td></tr>
@@ -50,16 +50,16 @@ footer{background:#0e1929;color:#aebaca;padding:27px 0}.foot{display:flex;justif
 <tr><td>South Korea</td><td>Korea Exchange</td><td>KOSPI, KOSDAQ</td><td class="pending">Feed pending</td></tr>
 <tr><td>Other markets</td><td>Australia, Singapore, Canada &amp; more</td><td>ASX 200, STI, S&amp;P/TSX Composite</td><td class="pending">Feed pending</td></tr>
 </tbody></table></div></section>
-<section class="section" id="metals"><div class="section-head"><div><div class="kicker">02 / Precious metals</div><h2>Gold &amp; Silver Rates</h2></div><span class="status">Live rates not connected</span></div>
+<section class="section" id="metals"><div class="section-head"><div><div class="kicker">02 / Precious metals</div><h2>Gold &amp; Silver Rates</h2></div><span class="status">Free reference data · source required</span></div>
 <p class="section-intro">International spot prices and Indian retail reference rates, with purity, currency, unit, location and update time clearly identified. Rates will not be displayed as live until a verified data source is connected.</p>
 <div class="metals">
-<div class="metal"><small>INTERNATIONAL GOLD</small><strong>—</strong><span>USD / troy ounce · awaiting verified feed</span></div>
+<div class="metal"><small>INTERNATIONAL GOLD</small><strong>—</strong><span>USD / troy ounce · free source to be verified</span></div>
 <div class="metal"><small>INDIA GOLD 24K</small><strong>—</strong><span>INR / 10 grams · awaiting verified feed</span></div>
 <div class="metal"><small>INDIA GOLD 22K / 18K</small><strong>—</strong><span>INR / 10 grams · awaiting verified feed</span></div>
-<div class="metal"><small>SILVER</small><strong>—</strong><span>International USD/oz &amp; India INR/kg · feed pending</span></div>
+<div class="metal"><small>SILVER</small><strong>—</strong><span>International USD/oz &amp; India INR/kg · free source to be verified</span></div>
 </div>
 <div class="notice">Every rate update must show source, date and exact time (IST where applicable), currency, unit, purity and whether it is indicative, delayed or live. City-wise taxes and making charges must not be mixed into benchmark rates.</div></section>
-<section class="section" id="ipos"><div class="section-head"><div><div class="kicker">03 / Primary markets</div><h2>IPO Intelligence</h2></div><span class="status">Verified announcements only</span></div>
+<section class="section" id="ipos"><div class="section-head"><div><div class="kicker">03 / Primary markets</div><h2>IPO Intelligence</h2></div><span class="status">Free official disclosures</span></div>
 <div class="grid">
 <article class="card"><div class="mini">India IPO Calendar</div><h3>Upcoming &amp; Open IPOs</h3><p>Issue dates, price band, lot size, issue size, registrar, lead managers, subscription status and official offer documents.</p></article>
 <article class="card"><div class="mini">Global IPO Calendar</div><h3>International Listings</h3><p>Major global IPO announcements, exchange, offer range, expected listing date and official prospectus links.</p></article>
@@ -74,7 +74,7 @@ footer{background:#0e1929;color:#aebaca;padding:27px 0}.foot{display:flex;justif
 <article class="card"><div class="mini">Currency &amp; Rates</div><h3>Forex &amp; Bond Markets</h3><p>Major currency pairs, USD/INR, government bond yields and cross-market implications.</p></article>
 <article class="card"><div class="mini">Research Method</div><h3>Technical + Fundamental</h3><p>Separate fact, interpretation and scenario. Include sources, assumptions, risk factors and the date of analysis.</p></article>
 </div></section>
-<section class="section" id="funds"><div class="section-head"><div><div class="kicker">05 / Fund intelligence</div><h2>Mutual Funds &amp; ETFs</h2></div><span class="status">Official data sources required</span></div>
+<section class="section" id="funds"><div class="section-head"><div><div class="kicker">05 / Fund intelligence</div><h2>Mutual Funds &amp; ETFs</h2></div><span class="status">Free public-source research</span></div>
 <div class="two">
 <article class="card"><div class="mini">India</div><h3>Indian Mutual Funds &amp; ETFs</h3><ul class="list"><li>Equity, debt, hybrid and index funds</li><li>ETF categories and benchmark tracking</li><li>Expense ratio, AUM, portfolio and risk</li><li>Rolling returns and benchmark comparison</li><li>AMFI, SEBI and AMC disclosures</li></ul></article>
 <article class="card"><div class="mini">International</div><h3>Global Funds &amp; ETFs</h3><ul class="list"><li>Major US and international ETFs</li><li>Index, sector, bond and commodity ETFs</li><li>Holdings, fees, liquidity and tracking error</li><li>Country and currency exposure</li><li>Issuer factsheets and exchange disclosures</li></ul></article>
