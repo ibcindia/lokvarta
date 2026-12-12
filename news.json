@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:41:14+05:30",
+  "updated_at": "2026-12-12T14:43:00+05:30",
   "news": [
     {
       "slug": "maharashtra-534-unauthorised-schools-action-2026",
@@ -3415,6 +3415,35 @@
       "published_at": "2026-12-12T14:41:14+05:30",
       "cover_image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Students_in_classroom.jpg/1280px-Students_in_classroom.jpg",
       "cover_image_source_url": "https://commons.wikimedia.org/wiki/File:Students_in_classroom.jpg"
+    },
+    {
+      "slug": "india-niti-aayog-quantum-risk-framework-rbi-sebi-trai-2026",
+      "status": "published",
+      "language": "mr",
+      "category_slug": "technology",
+      "title_en": "NITI Aayog Unveils Quantum Risk Framework; RBI, SEBI and TRAI to Be Approached",
+      "title_mr": "क्वांटम संगणनाच्या सायबर धोक्यांसाठी भारताची नवी चौकट; RBI, SEBI, TRAI शी संपर्क साधणार",
+      "excerpt_en": "NITI Aayog has released a framework to help organisations assess how quantum computing could threaten existing digital systems. It plans to approach RBI, SEBI and TRAI so regulated entities can assess vulnerabilities and prepare for quantum-safe infrastructure.",
+      "excerpt_mr": "क्वांटम संगणनामुळे सध्याच्या डिजिटल यंत्रणांना निर्माण होऊ शकणारे धोके तपासण्यासाठी नीती आयोगाने नवी मूल्यांकन चौकट प्रसिद्ध केली आहे. संबंधित संस्थांनी जोखीम तपासावी यासाठी RBI, SEBI आणि TRAI शी संपर्क साधण्याची योजना आहे.",
+      "body_en": "NITI Aayog released its Quantum Risk Assessment Framework in New Delhi on December 11, 2026. The report was unveiled by Vice-Chairman Ashok Kumar Lahiri, Member Abhay Karandikar and senior officials. It is designed to help organisations evaluate vulnerabilities that could emerge as quantum computing advances.\n\nThe framework focuses on the exposure of existing digital infrastructure. Sufficiently powerful quantum computers could undermine some cryptographic methods that protect sensitive communications, financial transactions and stored information. The framework is a preparedness tool; it does not mean current encryption has already been broken.\n\nNITI Aayog Member Abhay Karandikar told Moneycontrol that the think tank plans to approach the Reserve Bank of India, Securities and Exchange Board of India and Telecom Regulatory Authority of India. The aim is to encourage regulated organisations to assess their exposure and report findings to their regulators.\n\nThe initiative supports wider efforts to strengthen critical information infrastructure and prepare for quantum-safe security. Organisations may need to identify cryptographic systems in use, assess where sensitive data is stored or transmitted, and plan upgrades in phases. The framework itself does not impose a new compliance deadline on every organisation.\n\nThe report and official launch photographs are available through NITI Aayog and the Press Information Bureau. Institutions should consult the full report and subsequent regulator directions before making operational decisions.",
+      "body_mr": "क्वांटम संगणन तंत्रज्ञानाच्या प्रगतीमुळे भविष्यात विद्यमान डिजिटल यंत्रणांना कोणते सायबर धोके निर्माण होऊ शकतात, याचे मूल्यांकन करण्यासाठी नीती आयोगाने ‘क्वांटम रिस्क असेसमेंट फ्रेमवर्क’ प्रसिद्ध केले आहे. ११ डिसेंबर २०२६ रोजी नवी दिल्ली येथे आयोगाचे उपाध्यक्ष अशोक कुमार लाहिरी, सदस्य अभय करंदीकर आणि वरिष्ठ अधिकाऱ्यांच्या उपस्थितीत अहवालाचे प्रकाशन झाले.\n\nसध्याच्या डिजिटल पायाभूत सुविधांमधील कूटलेखन आणि माहिती-सुरक्षा यंत्रणा भविष्यातील शक्तिशाली क्वांटम संगणकांसमोर कितपत सक्षम राहतील, याचा अभ्यास या चौकटीत केला जाणार आहे. क्वांटम संगणक काही सध्याच्या कूटलेखन पद्धतींना आव्हान देऊ शकतात; मात्र याचा अर्थ आजची सर्व कूटलेखन यंत्रणा आधीच भेदली गेली आहे, असा होत नाही.\n\nनीती आयोगाचे सदस्य अभय करंदीकर यांनी मनीकंट्रोलला दिलेल्या माहितीनुसार, या विषयावर भारतीय रिझर्व्ह बँक (RBI), भारतीय प्रतिभूती आणि विनिमय मंडळ (SEBI) तसेच दूरसंचार नियामक प्राधिकरण (TRAI) यांच्याशी संपर्क साधण्याची आयोगाची योजना आहे. संबंधित नियामकांच्या अखत्यारीतील संस्थांनी स्वतःच्या डिजिटल यंत्रणांमधील जोखीम तपासावी आणि निष्कर्ष सादर करावेत, हा त्यामागील उद्देश आहे.\n\nमहत्त्वाच्या माहिती-पायाभूत सुविधांची सुरक्षितता वाढवणे आणि भविष्यात क्वांटम-सुरक्षित तंत्रज्ञानाकडे नियोजनबद्ध संक्रमण करणे, हा या उपक्रमाचा व्यापक हेतू आहे. संस्थांनी वापरातील कूटलेखन प्रणाली, संवेदनशील माहितीचे साठवण व हस्तांतरण आणि आवश्यक तांत्रिक सुधारणा यांचा टप्प्याटप्प्याने आढावा घेणे अपेक्षित आहे. या चौकटीमुळे प्रत्येक संस्थेवर तत्काळ नवी कायदेशीर अंतिम मुदत लागू झाली आहे, असा अर्थ होत नाही.\n\nसविस्तर अहवाल आणि अधिकृत प्रकाशनाची छायाचित्रे नीती आयोग व प्रेस इन्फॉर्मेशन ब्युरोच्या संकेतस्थळावर उपलब्ध आहेत. प्रत्यक्ष अंमलबजावणीचे निर्णय घेण्यापूर्वी संस्थांनी संपूर्ण अहवाल आणि संबंधित नियामकांचे पुढील निर्देश तपासावेत.",
+      "source_url": "https://www.pib.gov.in/ShowAlbum.aspx?albumid=236053&lang=1&reg=3",
+      "source_name": "Press Information Bureau; Moneycontrol",
+      "author_name": "Lokvarta Desk",
+      "is_breaking": false,
+      "is_featured": false,
+      "source_references": [
+        "https://www.moneycontrol.com/news/business/niti-aayog-to-approach-rbi-sebi-trai-for-quantum-risk-assessment-of-regulated-entities-14101859.html",
+        "https://www.pib.gov.in/MediaInvitationShare.aspx?InvitationID=159450&lang=1&reg=3"
+      ],
+      "cover_image_alt": "नीती आयोगाचे उपाध्यक्ष डॉ. अशोक कुमार लाहिरी क्वांटम रिस्क असेसमेंट फ्रेमवर्कच्या प्रकाशनावेळी संबोधित करताना, नवी दिल्ली, ११ डिसेंबर २०२६",
+      "cover_image_credit": "Press Information Bureau, Government of India",
+      "cover_image_rights_note": "भारत सरकारच्या PIB अधिकृत फोटो अल्बममधील छायाचित्र; श्रेय PIB ला दिले आहे.",
+      "created_at": "2026-12-12T14:43:00+05:30",
+      "updated_at": "2026-12-12T14:43:00+05:30",
+      "published_at": "2026-12-12T14:43:00+05:30",
+      "cover_image_url": "https://www.pib.gov.in/Downloadimg.aspx?fn=2026/Dec/H20261211222964.JPG&reg=48&lang=2",
+      "cover_image_source_url": "https://www.pib.gov.in/ShowAlbum.aspx?albumid=236053&lang=1&reg=3"
     }
   ]
 }
