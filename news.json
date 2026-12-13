@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:40:00+05:30",
+  "updated_at": "2026-12-13T15:42:00+05:30",
   "news": [
     {
       "status": "published",
@@ -7258,11 +7258,13 @@
         "https://www.reuters.com/world/europe/belgian-government-collapses-premier-de-wever-resigns-2026-12-12/",
         "https://apnews.com/article/7387c2c0395712eb8b83150719cc2684"
       ],
-      "cover_image_url": "",
-      "cover_image_alt": "",
-      "cover_image_credit": "",
-      "cover_image_source_url": "",
-      "cover_image_rights_note": "फोटो उपलब्धतेनुसार संपादकीय संदर्भासाठी वापरला आहे. पुनर्वापराचे हक्क/परवानगी स्वतंत्रपणे तपासावी."
+      "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Belgium.svg?width=1280",
+      "cover_image_alt": "बेल्जियमचा राष्ट्रीय ध्वज — प्रतिनिधिक छायाचित्र",
+      "cover_image_credit": "Wikimedia Commons",
+      "cover_image_source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Belgium.svg?width=1280",
+      "cover_image_rights_note": "प्रतिनिधिक ध्वजाचे छायाचित्र. Wikimedia Commons वरील फाइलच्या परवान्याच्या अटी लागू.",
+      "cover_image_title": "बेल्जियमचा राष्ट्रीय ध्वज",
+      "cover_image_caption": "बेल्जियममधील राजकीय घडामोडींच्या बातमीसाठी प्रतिनिधिक छायाचित्र."
     },
     {
       "status": "published",
