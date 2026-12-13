@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-13T11:38:48+05:30",
+  "updated_at": "2026-12-13T11:45:00+05:30",
   "news": [
+    {
+      "status": "published",
+      "language": "mr",
+      "category_slug": "india",
+      "author_name": "Lokvarta Desk",
+      "is_breaking": false,
+      "is_featured": false,
+      "created_at": "2026-12-13T11:45:00+05:30",
+      "updated_at": "2026-12-13T11:45:00+05:30",
+      "published_at": "2026-12-13T11:45:00+05:30",
+      "slug": "delhi-aqi-moderate-poor-stations-december-13-2026",
+      "title_en": "Delhi Records Moderate Air Quality; 13 Monitoring Stations Report Poor AQI",
+      "title_mr": "दिल्लीतील हवेची गुणवत्ता मध्यम; १३ केंद्रांवर प्रदूषणाची पातळी खराब",
+      "excerpt_en": "Delhi recorded an overall AQI of 155 on Sunday morning. Thirteen of the city’s 54 monitoring stations were in the poor category, with Jahangirpuri reporting 255.",
+      "excerpt_mr": "रविवारी सकाळी दिल्लीचा एकूण वायू गुणवत्ता निर्देशांक १५५ नोंदवण्यात आला. शहरातील ५४ पैकी १३ केंद्रांवर हवा खराब श्रेणीत होती; जहांगीरपुरी येथे २५५ AQI नोंदला गेला.",
+      "body_en": "Delhi recorded an overall Air Quality Index (AQI) of 155 on Sunday morning, placing the city in the moderate category, according to the Sameer app data cited by The Indian Express on December 13, 2026. Of the 54 monitoring stations in the city, 13 recorded poor air quality. Jahangirpuri reported the highest reading at 255.\\n\\nThe India Meteorological Department data cited in the report showed a minimum temperature of 11.7 degrees Celsius, which was 3.1 degrees above the seasonal average. The maximum temperature was expected to reach around 22 degrees Celsius. Relative humidity was recorded at 91 per cent at 8.30 am.\\n\\nAir quality can vary significantly between neighbourhoods and monitoring stations. Residents are advised to check current local readings before making outdoor plans, particularly if they are sensitive to air pollution.",
+      "body_mr": "१३ डिसेंबर २०२६ रोजी रविवारी सकाळी दिल्लीचा एकूण वायू गुणवत्ता निर्देशांक (AQI) १५५ नोंदवण्यात आला. त्यामुळे शहराची हवा मध्यम श्रेणीत असल्याचे द इंडियन एक्स्प्रेसने Sameer अॅपच्या आकडेवारीचा हवाला देत वृत्त दिले. दिल्लीतील ५४ निरीक्षण केंद्रांपैकी १३ केंद्रांवर हवेची गुणवत्ता खराब श्रेणीत होती. जहांगीरपुरी येथे सर्वाधिक २५५ AQI नोंदवण्यात आला.\\n\\nभारतीय हवामान विभागाच्या आकडेवारीनुसार दिल्लीचे किमान तापमान ११.७ अंश सेल्सिअस होते. हे हंगामी सरासरीपेक्षा ३.१ अंशांनी अधिक होते. कमाल तापमान सुमारे २२ अंश सेल्सिअसपर्यंत जाण्याचा अंदाज होता. सकाळी ८.३० वाजता सापेक्ष आर्द्रता ९१ टक्के नोंदवण्यात आली.\\n\\nविविध परिसरांमध्ये प्रदूषणाची पातळी वेगवेगळी असू शकते. त्यामुळे बाहेर जाण्यापूर्वी स्थानिक केंद्रांवरील ताजे AQI तपासावे, विशेषतः प्रदूषणाचा त्रास होणाऱ्या नागरिकांनी काळजी घ्यावी.",
+      "source_name": "The Indian Express; Sameer App (as cited); India Meteorological Department (as cited)",
+      "source_url": "https://indianexpress.com/article/india/india-news-live-updates-13-december-2026-bjp-congress-delimitation-modi-canada-visit-g20-carney-delhi-mumbai-news-11003478/lite/",
+      "source_references": [
+        "https://indianexpress.com/article/india/india-news-live-updates-13-december-2026-bjp-congress-delimitation-modi-canada-visit-g20-carney-delhi-mumbai-news-11003478/lite/"
+      ],
+      "cover_image_url": "",
+      "cover_image_alt": "दिल्लीतील हवेची गुणवत्ता आणि प्रदूषण मोजणारे निरीक्षण केंद्र",
+      "cover_image_credit": "",
+      "cover_image_source_url": "",
+      "cover_image_rights_note": "छायाचित्राचा वापर/परवानगी पडताळल्याशिवाय प्रतिमा जोडलेली नाही."
+    },
+    {
+      "status": "published",
+      "language": "mr",
+      "category_slug": "india",
+      "author_name": "Lokvarta Desk",
+      "is_breaking": false,
+      "is_featured": false,
+      "created_at": "2026-12-13T11:45:00+05:30",
+      "updated_at": "2026-12-13T11:45:00+05:30",
+      "published_at": "2026-12-13T11:45:00+05:30",
+      "slug": "vandalur-zoo-escaped-tiger-recaptured-december-2026",
+      "title_en": "Escaped Tiger Safely Recaptured at Vandalur Zoo After Search Operation",
+      "title_mr": "वंडलूर प्राणिसंग्रहालयातून बाहेर पडलेला वाघ सुरक्षित पकडला; आठ दिवसांचे शोधकार्य पूर्ण",
+      "excerpt_en": "Tamil Nadu’s Forest Minister said the 12-year-old male tiger that escaped from Arignar Anna Zoological Park was safely recaptured. Authorities said an investigation will examine how it got out.",
+      "excerpt_mr": "अरिग्नार अण्णा प्राणिसंग्रहालयातून बाहेर पडलेला १२ वर्षांचा नर वाघ सुरक्षित पकडण्यात आल्याची माहिती तामिळनाडूच्या वनमंत्र्यांनी दिली. वाघ बाहेर कसा पडला याची चौकशी होणार आहे.",
+      "body_en": "A 12-year-old male tiger that escaped from Arignar Anna Zoological Park, popularly known as Vandalur Zoo, in Tamil Nadu has been safely recaptured, Forest Minister R V Ranjith Kumar announced on Saturday. The Indian Express reported the announcement in its December 13, 2026 live updates.\\n\\nThe tiger had gone missing on December 5, prompting a search operation involving forest department officials, veterinary teams and police personnel. The minister thanked the teams and residents in nearby areas for their cooperation. He also said that a detailed inquiry would be conducted into the circumstances of the escape.\\n\\nThe safe recapture brings the search operation to a close. The incident has renewed attention on animal enclosure security, monitoring arrangements and coordination among zoo and wildlife authorities.",
+      "body_mr": "तामिळनाडूमधील अरिग्नार अण्णा प्राणिसंग्रहालयातून, म्हणजेच वंडलूर प्राणिसंग्रहालयातून, बाहेर पडलेला १२ वर्षांचा नर वाघ सुरक्षित पकडण्यात आला आहे. राज्याचे वनमंत्री आर. व्ही. रंजित कुमार यांनी शनिवारी ही माहिती दिली. १३ डिसेंबर २०२६ रोजी द इंडियन एक्स्प्रेसने आपल्या थेट वृत्तांकनात या घोषणेची नोंद केली.\\n\\n५ डिसेंबर रोजी वाघ बेपत्ता झाल्यानंतर वनविभागाचे अधिकारी, पशुवैद्यकीय पथके आणि पोलिसांनी शोधमोहीम सुरू केली होती. या कामात सहकार्य केल्याबद्दल मंत्र्यांनी संबंधित पथके आणि परिसरातील नागरिकांचे आभार मानले. वाघ प्राणिसंग्रहालयातून बाहेर कसा पडला, याची सविस्तर चौकशी केली जाणार असल्याचेही त्यांनी सांगितले.\\n\\nवाघ सुरक्षित सापडल्याने शोधमोहीम पूर्ण झाली आहे. या घटनेमुळे प्राणिसंग्रहालयातील प्राण्यांच्या बंदिस्त जागांची सुरक्षा, देखरेख व्यवस्था आणि वन्यजीव प्रशासनातील समन्वय याकडे पुन्हा लक्ष वेधले गेले आहे.",
+      "source_name": "The Indian Express; Tamil Nadu Forest Minister (as quoted)",
+      "source_url": "https://indianexpress.com/article/india/india-news-live-updates-13-december-2026-bjp-congress-delimitation-modi-canada-visit-g20-carney-delhi-mumbai-news-11003478/lite/",
+      "source_references": [
+        "https://indianexpress.com/article/india/india-news-live-updates-13-december-2026-bjp-congress-delimitation-modi-canada-visit-g20-carney-delhi-mumbai-news-11003478/lite/"
+      ],
+      "cover_image_url": "",
+      "cover_image_alt": "वंडलूर प्राणिसंग्रहालयातील वाघाबाबतचे वृत्त",
+      "cover_image_credit": "",
+      "cover_image_source_url": "",
+      "cover_image_rights_note": "छायाचित्राचा वापर/परवानगी पडताळल्याशिवाय प्रतिमा जोडलेली नाही."
+    },
     {
       "status": "published",
       "language": "mr",
