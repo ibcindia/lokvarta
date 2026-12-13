@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:45:00+05:30",
+  "updated_at": "2026-12-13T12:00:00+05:30",
   "news": [
     {
       "status": "published",
@@ -252,11 +252,11 @@
       "source_references": [
         "https://indianexpress.com/article/mumbai/bmc-mmrda-face-off-bkc-air-quality-1016-crore-pod-taxi-project-notice-11003442/"
       ],
-      "cover_image_url": "",
-      "cover_image_alt": "BKC पॉड टॅक्सी प्रकल्पाचे छायाचित्र स्वतंत्रपणे पडताळणे बाकी आहे.",
-      "cover_image_credit": "",
-      "cover_image_source_url": "",
-      "cover_image_rights_note": "छायाचित्राचा वापर/परवानगी पडताळल्याशिवाय प्रतिमा जोडलेली नाही."
+      "cover_image_url": "https://images.indianexpress.com/2026/12/bmc-12_20261213024459.jpg?w=1024",
+      "cover_image_alt": "BKC मधील धूळ नियंत्रणाच्या कारवाईवरील वृत्तासाठी वापरलेले BMC संदर्भातील छायाचित्र",
+      "cover_image_credit": "The Indian Express (File Photo)",
+      "cover_image_source_url": "https://indianexpress.com/article/mumbai/bmc-mmrda-face-off-bkc-air-quality-1016-crore-pod-taxi-project-notice-11003442/",
+      "cover_image_rights_note": "मूळ वृत्तातील File Photo; पुनर्वापरासाठी स्वतंत्र परवानगी/अटी तपासणे आवश्यक."
     },
     {
       "status": "published",
