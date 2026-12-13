@@ -160,7 +160,7 @@
       "is_breaking": false,
       "is_featured": false,
       "created_at": "2026-12-13T12:58:53+05:30",
-      "updated_at": "2026-12-13T12:58:53+05:30",
+      "updated_at": "2026-12-13T13:18:00+05:30",
       "published_at": "2026-12-13T12:58:53+05:30",
       "slug": "nagpur-road-rage-traffic-disputes-violence-december-13-2026",
       "title_en": "Nagpur Reports Rising Concern Over Road-Rage Incidents Turning Minor Disputes Violent",
@@ -174,11 +174,13 @@
       "source_references": [
         "https://timesofindia.indiatimes.com/city/nagpur/crush-stab-kill-city-turning-into-indias-road-rage-capital/articleshow/136688852.cms"
       ],
-      "cover_image_url": "",
-      "cover_image_alt": "",
-      "cover_image_credit": "",
-      "cover_image_source_url": "",
-      "cover_image_rights_note": "प्रतिमेचे पुनर्वापर हक्क/परवानगी पडताळल्याशिवाय छायाचित्र जोडलेले नाही."
+      "cover_image_url": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-113793284/113793284.jpg",
+      "cover_image_alt": "रस्त्यावरील वाहतूक वादाचे प्रातिनिधिक छायाचित्र",
+      "cover_image_credit": "The Times of India",
+      "cover_image_source_url": "https://timesofindia.indiatimes.com/city/nagpur/crush-stab-kill-city-turning-into-indias-road-rage-capital/articleshow/136688852.cms",
+      "cover_image_rights_note": "छायाचित्राचा स्रोत The Times of India नमूद केला आहे; पुनर्वापराची परवानगी/हक्क स्वतंत्रपणे पडताळणे आवश्यक.",
+      "cover_image_title": "नागपुरात रोड-रेजच्या घटनांबाबत चिंता",
+      "cover_image_caption": "वाहतुकीतील वादाचे प्रातिनिधिक छायाचित्र. हे नागपुरातील वृत्तात नमूद केलेल्या विशिष्ट घटनेचे छायाचित्र असल्याचा दावा नाही."
     },
     {
       "status": "published",
