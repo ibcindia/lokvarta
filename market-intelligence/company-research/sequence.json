@@ -1,0 +1,26 @@
+{
+  "section": "LOKVARTA FINPULSE — Indian Listed Companies 5-Year Analysis",
+  "updated_at": "2026-12-15T08:34:54+05:30",
+  "note": "Covered means a company has already been researched in this series, whether or not its article was published. Do not select these companies again.",
+  "companies": [
+    {
+      "sequence": 1,
+      "company": "Tata Consultancy Services Limited",
+      "symbol": "TCS",
+      "status": "researched_in_chat_publication_not_verified"
+    },
+    {
+      "sequence": 2,
+      "company": "Infosys Limited",
+      "symbol": "INFY",
+      "status": "researched_in_chat_publication_not_verified"
+    },
+    {
+      "sequence": 3,
+      "company": "HDFC Bank Limited",
+      "symbol": "HDFCBANK",
+      "status": "researched_this_run_publication_not_verified"
+    }
+  ],
+  "next_selection_rule": "Choose one new Indian listed company not present in this register; verify against existing published company-analysis articles before research."
+}
