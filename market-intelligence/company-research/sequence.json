@@ -1,6 +1,6 @@
 {
   "section": "LOKVARTA FINPULSE — Indian Listed Companies 5-Year Analysis",
-  "updated_at": "2026-12-15T08:34:54+05:30",
+  "updated_at": "2026-12-16T08:24:25+05:30",
   "note": "Covered means a company has already been researched in this series, whether or not its article was published. Do not select these companies again.",
   "companies": [
     {
@@ -20,6 +20,12 @@
       "company": "HDFC Bank Limited",
       "symbol": "HDFCBANK",
       "status": "researched_this_run_publication_not_verified"
+    },
+    {
+      "sequence": 4,
+      "company": "ICICI Bank Limited",
+      "symbol": "ICICIBANK",
+      "status": "researched_draft_saved_to_repository_publication_not_verified"
     }
   ],
   "next_selection_rule": "Choose one new Indian listed company not present in this register; verify against existing published company-analysis articles before research."
