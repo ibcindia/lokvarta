@@ -21,13 +21,13 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const cats={maharashtra:{mr:'महाराष्ट्र',en:'Maharashtra'},india:{mr:'देश',en:'India'},world:{mr:'जग',en:'World'},politics:{mr:'राजकारण',en:'Politics'},business:{mr:'व्यापार',en:'Business'},sports:{mr:'क्रीडा',en:'Sports'},entertainment:{mr:'मनोरंजन',en:'Entertainment'},technology:{mr:'तंत्रज्ञान',en:'Technology'},education:{mr:'शिक्षण',en:'Education'},health:{mr:'आरोग्य',en:'Health'},features:{mr:'विशेष',en:'Features'},videos:{mr:'व्हिडिओ',en:'Videos'}};
 let newsItem=null,currentLang=localStorage.getItem('lokvarta-language')==='mr'?'mr':'en';
 function renderBody(text,quotes){
- return String(text||'').split(/\\n\\s*\\n/).map(part=>{
-  const match=part.trim().match(/^\\[\\[QUOTE:([a-z0-9_-]+)\\]\\]$/i);
+ return String(text||'').split(/\n\s*\n/).map(part=>{
+  const match=part.trim().match(/^\[\[QUOTE:([a-z0-9_-]+)\]\]$/i);
   if(match){
    const q=(quotes||{})[match[1]];
    if(q)return '<blockquote class="quote-box quote-'+esc(q.color||'blue')+'"><div class="quote-label">'+esc(q.label||'')+'</div><p>'+esc(q.text||'')+'</p><cite>'+esc(q.attribution||'')+'</cite></blockquote>';
   }
-  return '<p>'+esc(part).replace(/\\n/g,'<br>')+'</p>';
+  return '<p>'+esc(part).replace(/\n/g,'<br>')+'</p>';
  }).join('');
 }
 function renderArticle(){
