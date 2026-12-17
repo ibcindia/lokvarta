@@ -43,10 +43,10 @@ function renderBody(text,quotes){
    if(q)return '<blockquote class="quote-box quote-'+esc(q.color||'blue')+'"><div class="quote-label">'+esc(q.label||'')+'</div><p>'+esc(q.text||'')+'</p><cite>'+esc(q.attribution||'')+'</cite></blockquote>';
   }
   let safe=esc(part).replace(/\n/g,'<br>');
-  safe=safe.replace(/\\*\\*भरत गौतम:\\*\\*/g,'<strong class="interviewer-name">भरत गौतम:</strong>');
-  safe=safe.replace(/\\*\\*प्रविण एसके पवार:\\*\\*/g,'<strong class="interviewee-name">प्रविण एसके पवार:</strong>');
-  safe=safe.replace(/\\*\\*Bharat Gautam:\\*\\*/g,'<strong class="interviewer-name">Bharat Gautam:</strong>');
-  safe=safe.replace(/\\*\\*Pravin S\\.K\\. Pawar:\\*\\*/g,'<strong class="interviewee-name">Pravin S.K. Pawar:</strong>');
+  safe=safe.split('भरत गौतम:').join('<strong class="interviewer-name">भरत गौतम:</strong>');
+  safe=safe.split('प्रविण एसके पवार:').join('<strong class="interviewee-name">प्रविण एसके पवार:</strong>');
+  safe=safe.split('Bharat Gautam:').join('<strong class="interviewer-name">Bharat Gautam:</strong>');
+  safe=safe.split('Pravin S.K. Pawar:').join('<strong class="interviewee-name">Pravin S.K. Pawar:</strong>');
   return '<p>'+safe+'</p>';
  }).join('');
 }
