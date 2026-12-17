@@ -67,7 +67,7 @@ function renderArticle(){
  const photoTitleHasEnglish=/[A-Za-z]/.test(photoTitleRaw);
  const photoTitleHasMarathi=/[\u0900-\u097F]/.test(photoTitleRaw);
  const photoTitle=useEn?(n.cover_image_title_en||(photoTitleHasEnglish?photoTitleRaw:(n.title_en||title))):(n.cover_image_title_mr||(photoTitleHasMarathi?photoTitleRaw:(n.title_mr||title)));
- const photoCaption=n.cover_image_caption||'';
+ const photoCaption=useEn?(n.cover_image_caption_en||(/^[\\x00-\\x7F]*$/.test(n.cover_image_caption||'')?n.cover_image_caption:'')):(n.cover_image_caption_mr||n.cover_image_caption||'');
  const photoCredit=n.cover_image_credit||'';
  const keywords=Array.isArray(n.keywords)?n.keywords:(Array.isArray(n.seo_keywords)?n.seo_keywords:String(n.seo_keywords||n.keywords||'').split(/[,;|]/));
  const tags=['LOKVARTA',...(keywords||[]).map(x=>String(x).trim()).filter(Boolean)].slice(0,7);
